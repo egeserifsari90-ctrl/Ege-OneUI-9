@@ -4,7 +4,7 @@
   "country_code": "TR",
   "csc": "TUR",
   "generated_at": "2026-12-17",
-  "note": "No model-level Turkey stable One UI 9 record could be confirmed from the official pages reviewed. Empty devices[] means unverified, not unsupported. Do not infer from product family pages, beta announcements, or another CSC.",
+  "note": "Türkiye/TUR için model bazlı kararlı One UI 9 dağıtımı bu incelemede resmî kaynaklarla doğrulanamadı. devices[] boş olması desteklenmediği anlamına gelmez. Hong Kong/TGY veya başka CSC kayıtlarından TUR sonucu çıkarılamaz.",
   "devices": [],
   "required_fields_for_new_record": [
     "device_name",
@@ -46,7 +46,8 @@
     "findings": [
       "Samsung Türkiye's One UI 9 product page names Galaxy Z Fold8 Ultra, Galaxy Z Fold8 and Galaxy Z Flip8 as the first devices, but does not give Turkey-specific model codes or stable-release dates.",
       "Samsung Newsroom Türkiye's 20 May 2026 announcement concerns the Galaxy S26 beta; it is not proof of stable rollout to TUR CSC devices.",
-      "The general Samsung Turkey update guide explains how to check updates but does not list One UI 9 releases by model."
+      "The general Samsung Turkey update guide explains how to check updates but does not list One UI 9 releases by model.",
+      "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi."
     ],
     "conclusion": "No exact model code + active TUR CSC + dated official stable-release record was verified in this pass. Keep devices[] empty; this does not mean unsupported.",
     "review_status": "official_sources_reviewed_no_exact_TUR_release_record",
