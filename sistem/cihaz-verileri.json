@@ -1,6 +1,8 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-17",
-  "note": "No inferred compatibility. Add only exact model/CSC rows with a verifiable source URL.",
+  "schema_version": 2,
+  "generated_at": "2026-12-17T16:31:56.928035+00:00",
+  "source": "Structured country cihazlar.json files",
+  "device_count": 0,
+  "note": "Only explicit device entries are merged. Empty country device files do not imply compatibility.",
   "devices": []
 }
