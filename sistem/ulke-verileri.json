@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:42:48.036354+00:00",
+  "generated_at": "2026-12-17T16:43:03.669895+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -125,7 +125,28 @@
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for Japanese carrier channels.",
       "status": "needs_model_csc_verification",
       "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
-      "structured_data_path": "ulkeler/JP"
+      "structured_data_path": "ulkeler/JP",
+      "structured_csc_codes": [
+        "DCM",
+        "KDI",
+        "SBM",
+        "SJP",
+        "RKT"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        },
+        {
+          "name": "Samsung regional support",
+          "url": "https://www.samsung.com/jp/support/",
+          "source_type": "samsung_official",
+          "purpose": "Check exact regional notices before recording a device."
+        }
+      ]
     },
     {
       "name": "Hindistan",
@@ -135,7 +156,25 @@
       "csc": "INS",
       "evidence_summary": "Samsung's beta-program announcement names India; tracker records One UI 9 firmware for INS.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/IN",
+      "structured_csc_codes": [
+        "INS"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        },
+        {
+          "name": "Samsung regional support",
+          "url": "https://www.samsung.com/in/support/",
+          "source_type": "samsung_official",
+          "purpose": "Check exact regional notices before recording a device."
+        }
+      ]
     },
     {
       "name": "Birleşik Krallık",
