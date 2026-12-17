@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "country": "Kanada",
+  "country_code": "CA",
+  "csc_codes": [
+    "BMC",
+    "BWA",
+    "ESK",
+    "FMC",
+    "GLW",
+    "RWC",
+    "TLS",
+    "VMC",
+    "VTR",
+    "XAC",
+    "CHR",
+    "KDO"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}
