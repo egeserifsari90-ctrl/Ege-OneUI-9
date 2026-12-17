@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "country": "ABD",
+  "country_code": "US",
+  "csc_codes": [
+    "CHA",
+    "CCT",
+    "TMB",
+    "TMK",
+    "USC",
+    "XAA",
+    "ATT",
+    "LRA",
+    "TFN",
+    "VZW",
+    "XAR",
+    "ACG",
+    "AIO"
+  ],
+  "note": "CSC list is a market tracking scope, not proof of One UI 9.0 availability."
+}
