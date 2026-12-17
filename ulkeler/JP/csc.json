@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "country": "Japonya",
+  "country_code": "JP",
+  "csc_codes": [
+    "DCM",
+    "KDI",
+    "SBM",
+    "SJP",
+    "RKT"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}
