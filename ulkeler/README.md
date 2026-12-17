@@ -27,7 +27,7 @@ Bu klasör, One UI 9.0 için ülke/bölge bazında kanıt kayıtlarını toplar.
 - [Güney Afrika](./guney-afrika.md) — CSC: XFA, XFV
 - [Endonezya](./endonezya.md) — CSC: XID
 - [Malezya](./malezya.md) — CSC: XME
-- [Türkiye](./turkiye.md) — CSC: TUR
+- [Türkiye](./turkiye.md) — CSC: TUR · [Yapılandırılmış TR dosyaları](./TR/README.md)
 
 ## Kaynakların niteliği
 
