@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:00:00Z",
-  "source": "Structured country cihazlar.json files; official records only",
+  "generated_at": "2026-12-17T17:12:22.715287+00:00",
+  "source": "Structured country cihazlar.json files",
   "device_count": 64,
-  "note": "Only explicit device entries are merged. Empty country device files do not imply compatibility. Hong Kong records apply to TGY only and are not transferable to TUR.",
+  "note": "Only explicit device entries are merged. Empty country device files do not imply compatibility.",
   "devices": [
     {
       "device_name": "Galaxy S26",

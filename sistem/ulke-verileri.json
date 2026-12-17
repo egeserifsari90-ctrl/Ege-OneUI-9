@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T00:00:00Z",
+  "generated_at": "2026-12-17T17:12:22.715287+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
-  "note": "Country catalog only. This does not imply all Samsung devices in a country are updated. Device availability requires exact model + active CSC + official evidence.",
+  "note": "Country catalog only. This does not imply all Samsung devices in a country are updated.",
   "countries": [
     {
       "name": "ABD",
@@ -483,8 +483,8 @@
       "slug": "hong-kong",
       "iso_code": "HK",
       "csc": "TGY",
-      "evidence_summary": "Samsung Hong Kong's official One UI 9.0 Update Completed notice (2026-12-09) lists 64 model codes for Hong Kong/TGY. This evidence does not establish availability in other CSC regions.",
-      "status": "model_records_verified_for_hk_tgy",
+      "evidence_summary": "Samsung Hong Kong'un 9 Aralık 2026 tarihli resmî One UI 9.0 duyurusunun “Update Completed” tablosunda 64 model kodu yer alır. Aşağıdaki yapılandırılmış kayıtlar bu tabloyla model kodu ve tamamlanma tarihi düzeyinde eşleştirilmiştir. Bu kayıtlar yalnızca Hong Kong/TGY bölgesi içindir.",
+      "status": "needs_model_csc_verification",
       "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
       "structured_data_path": "ulkeler/HK",
       "structured_csc_codes": [
@@ -492,10 +492,10 @@
       ],
       "official_sources": [
         {
-          "name": "Samsung Hong Kong — One UI 9.0 Update Notice",
-          "url": "https://www.samsung.com/hk_en/support/newsalert/129982/",
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
           "source_type": "samsung_official",
-          "purpose": "Model-specific completed update list; Hong Kong/TGY only."
+          "purpose": "Research entry point only; not model-level proof."
         }
       ]
     },
@@ -572,8 +572,8 @@
       "slug": "turkiye",
       "iso_code": "TR",
       "csc": "TUR",
-      "evidence_summary": "Samsung Türkiye's official pages have been reviewed; no exact model code + active TUR CSC + dated stable One UI 9 release record was confirmed. Empty device list means unverified, not unsupported.",
-      "status": "official_sources_reviewed_no_exact_TUR_release_record",
+      "evidence_summary": "Samsung Türkiye'nin bölgesel One UI bilgileri izlenmektedir; tam model kodu ve TUR CSC ile kararlı sürüm kanıtı bulunmadığından cihaz kaydı eklenmemiştir.",
+      "status": "needs_model_csc_verification",
       "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
       "structured_data_path": "ulkeler/TR",
       "structured_csc_codes": [
