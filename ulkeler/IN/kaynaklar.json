@@ -32,7 +32,26 @@
       "url": "https://news.samsung.com/in/samsung-begins-official-rollout-of-one-ui-9-bringing-the-latest-galaxy-experiences-to-more-devices",
       "source_type": "samsung_official",
       "purpose": "National rollout announcement; states rollout begins with Galaxy S26 series, but does not enumerate INS CSC model numbers."
+    },
+    {
+      "name": "Samsung Newsroom India — One UI 9 Beta",
+      "url": "https://news.samsung.com/in/samsung-launches-one-ui-9-beta-for-galaxy-s26-series-users",
+      "source_type": "samsung_official",
+      "purpose": "Beta announcement dated 13 May 2026; beta participation is not completed stable rollout evidence."
+    },
+    {
+      "name": "Samsung Newsroom India — Galaxy S26 FE",
+      "url": "https://news.samsung.com/in/samsung-launches-galaxy-s26-fe-in-india-bringing-flagship-camera-galaxy-ai-and-powerful-performance",
+      "source_type": "samsung_official",
+      "purpose": "India product launch dated 14 September 2026; states Galaxy S26 FE launches with One UI 9."
+    },
+    {
+      "name": "Samsung India — News & Alerts",
+      "url": "https://www.samsung.com/in/support/newsalert/",
+      "source_type": "samsung_official",
+      "purpose": "Official regional support notice index; no specific One UI 9 INS CSC release evidence located in this research pass."
     }
   ],
-  "note": "Regional completed model-family list and Samsung India announcement are recorded as evidence. These pages do not show exact INS model codes; no code-specific rollout claims should be inferred."
+  "note": "Research review: official Samsung India sources confirm the listed model-family completed-upgrade page and selected rollout/product announcements. None of the inspected India notices exposes the exact INS CSC plus complete per-device model code/build record required for devices[]. Keep exact device entries empty rather than infer model-code variants.",
+  "research_checked_at": "2026-12-17"
 }

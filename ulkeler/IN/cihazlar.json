@@ -20,7 +20,7 @@
     "completed",
     "not_supported"
   ],
-  "note": "These are model-family records from Samsung India's completed-upgrade page, not device_code/CSC-qualified entries. Exact model-code and INS CSC release evidence is still required before creating records in devices[].",
+  "note": "No device-level records added. The public India pages support product-family or national rollout statements, but no exact INS CSC model-code release records. No model-code or CSC guesses.",
   "research_summary": {
     "source": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
     "source_page_last_updated": "2026-12-03",
@@ -139,6 +139,24 @@
         "month": "September 2026"
       }
     ],
-    "verification_limit": "The page identifies retail model families and completion months only. It does not state India model numbers or INS CSC per individual device."
+    "verification_limit": "The page identifies retail model families and completion months only. It does not state India model numbers or INS CSC per individual device.",
+    "review_date": "2026-12-17",
+    "research_findings": [
+      {
+        "model_family": "Galaxy S26 / S26+ / S26 Ultra",
+        "evidence": "Samsung Newsroom India rollout announcement; rollout begins 16 September 2026",
+        "classification": "official_rollout_announcement_not_ins_model_specific"
+      },
+      {
+        "model_family": "Galaxy S26 FE",
+        "evidence": "Samsung India says the India product launched with One UI 9 on 14 September 2026",
+        "classification": "ships_with_one_ui_9_not_upgrade_rollout"
+      },
+      {
+        "model_family": "Galaxy S23 family, M34, A25, A07, A15, A54, A55, A35, A56, A36",
+        "evidence": "Samsung India completed-upgrade list dated 3 December 2026",
+        "classification": "regional_model_family_list_no_full_model_code_or_ins_specific_build"
+      }
+    ]
   }
 }
