@@ -6,6 +6,7 @@ const valid = {
   device_name: "Galaxy Example", model_code: "SM-S999B", csc: "TUR",
   one_ui_version: "9.0", status: "completed",
   official_source_url: "https://www.samsung.com/tr/support/",
+  source_type: "samsung_official",
   source_date: "2026-12-17", source_type: "samsung_official", country_slug: "turkiye"
 };
 
