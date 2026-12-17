@@ -20,7 +20,43 @@
       "url": "https://www.samsung.com/tr/apps/samsung-members/",
       "source_type": "samsung_official",
       "use": "Regional announcements and device update notices."
+    },
+    {
+      "name": "Samsung Newsroom Türkiye — Galaxy S26 One UI 9 Beta duyurusu",
+      "url": "https://news.samsung.com/tr/samsungdan-galaxy-s26-serisi-icin-one-ui-9-beta-guncellemesi",
+      "source_type": "samsung_official",
+      "use": "20 Mayıs 2026 tarihli beta duyurusu; beta programının belirli pazarlarda başlayacağını ve Türkiye zamanlamasının o tarihte belli olmadığını belirtir. Kararlı TUR dağıtım kaydı değildir."
+    },
+    {
+      "name": "Samsung Türkiye — Galaxy yazılım güncelleme kılavuzu",
+      "url": "https://www.samsung.com/tr/support/mobile-devices/how-to-update-your-samsung-galaxy-phone-or-tablet/",
+      "source_type": "samsung_official",
+      "use": "12 Kasım 2026 güncellenmiş genel güncelleme kontrol kılavuzu; cihaz/model bazlı sürüm kaydı içermez."
+    },
+    {
+      "name": "Samsung Türkiye — Güncelmiyiz kullanım açıklaması",
+      "url": "https://www.samsung.com/tr/support/mobile-devices/guncelmiyizcom-nedir-ve-nasil-kullanilir/",
+      "source_type": "samsung_official",
+      "use": "13 Ağustos 2026 güncellenmiş açıklama; model bazında güncel ve planlanan yazılım sürümünün nasıl kontrol edileceğini açıklar. Bu sayfanın kendisi One UI 9 model dağıtım listesi değildir."
     }
   ],
-  "verification_requirement": "A One UI 9.0 Turkey rollout entry requires the exact model code and a Samsung official notice or the device's official update record. Generic marketing pages are not sufficient."
+  "verification_requirement": "Do not infer a TUR software release from a product-family marketing page, beta program or another country's CSC. Add a device record only after full model code, active CSC TUR and a dated official Samsung stable-update record are all evidenced.",
+  "research_checked_at": "2026-12-17",
+  "research_findings": [
+    {
+      "topic": "One UI 9 Turkey general availability",
+      "finding": "Samsung Türkiye's One UI 9 page describes the version and says its initial devices are Galaxy Z Fold8 Ultra, Galaxy Z Fold8 and Galaxy Z Flip8.",
+      "classification": "official_product_page_not_TUR_model_release"
+    },
+    {
+      "topic": "Galaxy S26 One UI 9 beta",
+      "finding": "Samsung Newsroom Türkiye published a beta notice on 2026-05-20; it lists selected beta markets and says Turkey timing was not yet known at publication.",
+      "classification": "beta_notice_not_stable_rollout"
+    },
+    {
+      "topic": "Turkey device-level rollout evidence",
+      "finding": "The reviewed official Turkey sources do not provide an exact full model code + active TUR CSC stable-rollout record in a dated release notice.",
+      "classification": "not_verified"
+    }
+  ]
 }
