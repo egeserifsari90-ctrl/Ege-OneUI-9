@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:48:59.187483+00:00",
+  "generated_at": "2026-12-17T16:50:27.897383+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -185,6 +185,12 @@
           "url": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
           "source_type": "samsung_official",
           "purpose": "Family-level regional rollout evidence. Page last updated 2026-12-03; listed model families and completion months are summarized in cihazlar.json. Does not expose exact model codes or a CSC-specific notice."
+        },
+        {
+          "name": "Samsung Newsroom India — One UI 9 rollout announcement",
+          "url": "https://news.samsung.com/in/samsung-begins-official-rollout-of-one-ui-9-bringing-the-latest-galaxy-experiences-to-more-devices",
+          "source_type": "samsung_official",
+          "purpose": "National rollout announcement; states rollout begins with Galaxy S26 series, but does not enumerate INS CSC model numbers."
         }
       ]
     },
