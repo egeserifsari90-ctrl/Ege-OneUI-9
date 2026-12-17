@@ -55,7 +55,7 @@ function hasModelEvidence(device) {
     typeof device.csc === "string" &&
     /^[A-Z0-9]{3}$/.test(device.csc.trim()) &&
     typeof device.source_date === "string" &&
-    /^20\\d{2}-\\d{2}-\\d{2}$/.test(device.source_date) &&
+    /^20\d{2}-\d{2}-\d{2}$/.test(device.source_date) &&
     isOfficialSamsungUrl(getSourceUrl(device)) &&
     sourceIsOfficial
   );
