@@ -64,6 +64,11 @@
       "topic": "Turkey device-level rollout evidence",
       "finding": "The reviewed official Turkey sources do not provide an exact full model code + active TUR CSC stable-rollout record in a dated release notice.",
       "classification": "not_verified"
+    },
+    {
+      "topic": "Samsung Türkiye One UI 9 product page rechecked 2026-12-17",
+      "finding": "Page describes One UI 9 and initial device families; the retrieved content does not list a specific full model code, active TUR CSC, and dated stable rollout for any device.",
+      "classification": "official_general_page_not_model_csc_stable_release"
     }
   ],
   "research_review": {
