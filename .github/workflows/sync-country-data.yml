@@ -6,6 +6,7 @@ on:
     paths:
       - "ulkeler/**/*.md"
       - "ulkeler/*.md"
+      - "ulkeler/**/*.json"
       - "scripts/sync-country-data.py"
       - ".github/workflows/sync-country-data.yml"
   workflow_dispatch:
@@ -40,16 +41,16 @@ jobs:
             git reset --hard origin/main
             python3 scripts/sync-country-data.py
 
-            if git diff --quiet -- sistem/ulke-verileri.json; then
-              echo "Country data is already up to date."
+            if git diff --quiet -- sistem/ulke-verileri.json sistem/cihaz-verileri.json; then
+              echo "Combined data is already up to date."
               exit 0
             fi
 
-            git add sistem/ulke-verileri.json
-            git commit -m "Sync country index from Markdown records"
+            git add sistem/ulke-verileri.json sistem/cihaz-verileri.json
+            git commit -m "Sync combined country and device data"
 
             if git push origin HEAD:main; then
-              echo "Country data synchronized."
+              echo "Country and device data synchronized."
               exit 0
             fi
 
