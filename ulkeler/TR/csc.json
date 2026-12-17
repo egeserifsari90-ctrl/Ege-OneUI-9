@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "country": "Türkiye",
+  "country_code": "TR",
+  "csc_codes": [
+    {
+      "code": "TUR",
+      "label": "Türkiye",
+      "scope": "Turkey sales region",
+      "status": "listed_as_primary_market_code",
+      "note": "CSC code alone does not establish a device's update eligibility. Confirm the active CSC and complete model code on the device."
+    }
+  ],
+  "note": "Do not treat multi-country CSC codes such as EUX as Turkey-specific."
+}
