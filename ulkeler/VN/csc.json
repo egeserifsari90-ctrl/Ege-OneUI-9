@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Vietnam",
+  "country_code": "VN",
+  "csc_codes": [
+    "XXV"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}
