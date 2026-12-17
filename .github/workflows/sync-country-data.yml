@@ -39,5 +39,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add sistem/ulke-verileri.json
           git commit -m "Sync country index from Markdown records"
-          git pull --rebase origin main
           git push
