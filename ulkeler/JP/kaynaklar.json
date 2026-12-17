@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "country": "Japonya",
+  "country_code": "JP",
+  "sources": [
+    {
+      "name": "Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/",
+      "source_type": "samsung_official",
+      "purpose": "Research entry point only; not model-level proof."
+    },
+    {
+      "name": "Samsung regional support",
+      "url": "https://www.samsung.com/jp/support/",
+      "source_type": "samsung_official",
+      "purpose": "Check exact regional notices before recording a device."
+    }
+  ],
+  "note": "General landing pages are not rollout evidence."
+}
