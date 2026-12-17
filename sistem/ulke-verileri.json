@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17",
+  "project": "Ege One UI 9.0",
+  "note": "Country markdown pages are editorial records. Presence of a country file does not confirm every model is updated there. Exact model + CSC + official release evidence is required.",
+  "countries": [
+    {
+      "slug": "abd",
+      "file": "abd.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/abd.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "bae",
+      "file": "bae.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/bae.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "birlesik-krallik",
+      "file": "birlesik-krallik.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/birlesik-krallik.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "endonezya",
+      "file": "endonezya.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/endonezya.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "gana",
+      "file": "gana.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/gana.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "guney-afrika",
+      "file": "guney-afrika.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/guney-afrika.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "guney-kore",
+      "file": "guney-kore.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/guney-kore.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "hindistan",
+      "file": "hindistan.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/hindistan.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "hong-kong",
+      "file": "hong-kong.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/hong-kong.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "japonya",
+      "file": "japonya.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/japonya.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "kanada",
+      "file": "kanada.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/kanada.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "kazakistan",
+      "file": "kazakistan.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/kazakistan.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "libya",
+      "file": "libya.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/libya.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "malezya",
+      "file": "malezya.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/malezya.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "meksika",
+      "file": "meksika.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/meksika.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "panama",
+      "file": "panama.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/panama.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "rusya",
+      "file": "rusya.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/rusya.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "suudi-arabistan",
+      "file": "suudi-arabistan.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/suudi-arabistan.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "tayland",
+      "file": "tayland.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/tayland.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "tayvan",
+      "file": "tayvan.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/tayvan.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "turkiye",
+      "file": "turkiye.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/turkiye.md",
+      "status": "needs_model_csc_verification"
+    },
+    {
+      "slug": "vietnam",
+      "file": "vietnam.md",
+      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/vietnam.md",
+      "status": "needs_model_csc_verification"
+    }
+  ]
+}
