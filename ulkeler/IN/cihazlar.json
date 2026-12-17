@@ -20,5 +20,60 @@
     "completed",
     "not_supported"
   ],
-  "note": "Empty means no exact model/CSC rollout entry has been verified yet; it does not mean unsupported."
+  "note": "No model records created: official Samsung India page is a family-level completed-upgrade list; exact model code and INS-specific release evidence still required. This is not evidence that other models are unsupported.",
+  "research_summary": {
+    "source_page_last_updated": "2026-12-03",
+    "regional_models_listed_as_completed": [
+      {
+        "device_name": "Galaxy M34",
+        "month": "December 2026"
+      },
+      {
+        "device_name": "Galaxy A25",
+        "month": "December 2026"
+      },
+      {
+        "device_name": "Galaxy A07",
+        "month": "November 2026"
+      },
+      {
+        "device_name": "Galaxy A15",
+        "month": "November 2026"
+      },
+      {
+        "device_name": "Galaxy A54",
+        "month": "November 2026"
+      },
+      {
+        "device_name": "Galaxy A55",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy A35",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S23 Ultra",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S23+",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S23",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy A56",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy A36",
+        "month": "October 2026"
+      }
+    ],
+    "verification_caveat": "Samsung India page supports regional model family and completed-upgrade month, but not full model code and exact INS CSC-specific release. Do not create model_code/CSC device entries from this page alone.",
+    "source": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/"
+  }
 }
