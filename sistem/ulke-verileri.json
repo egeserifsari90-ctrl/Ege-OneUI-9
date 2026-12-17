@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:31:56.928035+00:00",
+  "generated_at": "2026-12-17T16:42:19.813024+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -14,7 +14,37 @@
       "csc": "CHA, CCT, TMB, TMK, USC, XAA, ATT, LRA, TFN, VZW, XAR, ACG, AIO",
       "evidence_summary": "Samsung One UI 9 beta program markets announcement includes the U.S.; stable rollout records are also tracked for several U.S. CSC channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/US",
+      "structured_csc_codes": [
+        "CHA",
+        "CCT",
+        "TMB",
+        "TMK",
+        "USC",
+        "XAA",
+        "ATT",
+        "LRA",
+        "TFN",
+        "VZW",
+        "XAR",
+        "ACG",
+        "AIO"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Search for global product and software announcements; not itself model-level rollout evidence."
+        },
+        {
+          "name": "Samsung Support",
+          "url": "https://www.samsung.com/us/support/",
+          "source_type": "samsung_official",
+          "purpose": "Regional support and model-specific notices where available; verify exact page before adding a device."
+        }
+      ]
     },
     {
       "name": "Kanada",
