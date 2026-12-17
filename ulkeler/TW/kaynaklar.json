@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "country": "Tayvan",
+  "country_code": "TW",
+  "sources": [
+    {
+      "name": "Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/",
+      "source_type": "samsung_official",
+      "purpose": "Research entry point only; not model-level proof."
+    }
+  ],
+  "note": "General landing page is not rollout evidence."
+}

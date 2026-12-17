@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "country": "Güney Afrika",
+  "country_code": "ZA",
+  "csc_codes": [
+    "XFA",
+    "XFV"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}

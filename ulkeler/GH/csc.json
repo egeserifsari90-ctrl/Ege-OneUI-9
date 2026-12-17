@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Gana",
+  "country_code": "GH",
+  "csc_codes": [
+    "ACR"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}

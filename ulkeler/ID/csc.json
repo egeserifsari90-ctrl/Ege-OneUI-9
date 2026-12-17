@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Endonezya",
+  "country_code": "ID",
+  "csc_codes": [
+    "XID"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}

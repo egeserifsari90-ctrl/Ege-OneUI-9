@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Birleşik Arap Emirlikleri",
+  "country_code": "AE",
+  "csc_codes": [
+    "XSG"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}

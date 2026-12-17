@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "country": "Birleşik Krallık",
+  "country_code": "GB",
+  "sources": [
+    {
+      "name": "Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/",
+      "source_type": "samsung_official",
+      "purpose": "Research entry point only; not model-level proof."
+    }
+  ],
+  "note": "General landing page is not rollout evidence."
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Malezya",
+  "country_code": "MY",
+  "csc_codes": [
+    "XME"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}

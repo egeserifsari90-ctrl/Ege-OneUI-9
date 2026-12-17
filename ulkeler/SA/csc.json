@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "country": "Suudi Arabistan",
+  "country_code": "SA",
+  "csc_codes": [
+    "KSA"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}
