@@ -23,7 +23,7 @@ Bu klasör, One UI 9.0 için ülke/bölge bazında kanıt kayıtlarını toplar.
 - [Rusya](./rusya.md) — CSC: SER
 - [Meksika](./meksika.md) — CSC: TCE
 - [Panama](./panama.md) — CSC: TPA
-- [Hong Kong](./hong-kong.md) — CSC: TGY
+- [Hong Kong](./hong-kong.md) — CSC: TGY · resmî tamamlanan listesinde 64 model/tarih kaydı
 - [Güney Afrika](./guney-afrika.md) — CSC: XFA, XFV
 - [Endonezya](./endonezya.md) — CSC: XID
 - [Malezya](./malezya.md) — CSC: XME
