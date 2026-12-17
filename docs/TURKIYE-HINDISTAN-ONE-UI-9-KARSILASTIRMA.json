@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "title": "Türkiye – Hindistan One UI 9 kaynak karşılaştırması",
+  "checked_at": "2026-12-17",
+  "method": "Only Samsung-owned official sources already recorded in the two country catalogs were compared. Product-family and beta announcements are kept distinct from a dated, stable, exact-model + CSC release record.",
+  "markets": [
+    {
+      "country": "Türkiye",
+      "country_code": "TR",
+      "csc": "TUR",
+      "official_source_count": 7,
+      "reviewed_sources": [
+        {
+          "name": "Samsung Türkiye One UI",
+          "url": "https://www.samsung.com/tr/one-ui/",
+          "source_type": "samsung_official",
+          "use": "General One UI information; not a model-specific deployment record."
+        },
+        {
+          "name": "Samsung Türkiye Support",
+          "url": "https://www.samsung.com/tr/support/",
+          "source_type": "samsung_official",
+          "use": "Device-specific support and software update guidance."
+        },
+        {
+          "name": "Samsung Members",
+          "url": "https://www.samsung.com/tr/apps/samsung-members/",
+          "source_type": "samsung_official",
+          "use": "Regional announcements and device update notices."
+        },
+        {
+          "name": "Samsung Newsroom Türkiye — Galaxy S26 One UI 9 Beta duyurusu",
+          "url": "https://news.samsung.com/tr/samsungdan-galaxy-s26-serisi-icin-one-ui-9-beta-guncellemesi",
+          "source_type": "samsung_official",
+          "use": "20 Mayıs 2026 tarihli beta duyurusu; beta programının belirli pazarlarda başlayacağını ve Türkiye zamanlamasının o tarihte belli olmadığını belirtir. Kararlı TUR dağıtım kaydı değildir."
+        },
+        {
+          "name": "Samsung Türkiye — Galaxy yazılım güncelleme kılavuzu",
+          "url": "https://www.samsung.com/tr/support/mobile-devices/how-to-update-your-samsung-galaxy-phone-or-tablet/",
+          "source_type": "samsung_official",
+          "use": "12 Kasım 2026 güncellenmiş genel güncelleme kontrol kılavuzu; cihaz/model bazlı sürüm kaydı içermez."
+        },
+        {
+          "name": "Samsung Türkiye — Güncelmiyiz kullanım açıklaması",
+          "url": "https://www.samsung.com/tr/support/mobile-devices/guncelmiyizcom-nedir-ve-nasil-kullanilir/",
+          "source_type": "samsung_official",
+          "use": "13 Ağustos 2026 güncellenmiş açıklama; model bazında güncel ve planlanan yazılım sürümünün nasıl kontrol edileceğini açıklar. Bu sayfanın kendisi One UI 9 model dağıtım listesi değildir."
+        },
+        {
+          "name": "Samsung Newsroom Türkiye — One UI 9.5 Beta",
+          "url": "https://news.samsung.com/tr/samsung-one-ui-9-5-beta-programini-baslatti",
+          "source_type": "samsung_official",
+          "use": "19 Kasım 2026 tarihli One UI 9.5 beta programı duyurusu; One UI 9 için model/CSC bazlı kararlı dağıtım kaydı değildir."
+        }
+      ],
+      "findings": [
+        "Samsung Türkiye's One UI 9 product page names Galaxy Z Fold8 Ultra, Galaxy Z Fold8 and Galaxy Z Flip8 as the first devices, but does not give Turkey-specific model codes or stable-release dates.",
+        "Samsung Newsroom Türkiye's 20 May 2026 announcement concerns the Galaxy S26 beta; it is not proof of stable rollout to TUR CSC devices.",
+        "The general Samsung Turkey update guide explains how to check updates but does not list One UI 9 releases by model."
+      ],
+      "exact_model_csc_stable_records": 0,
+      "conclusion": "Kayıtlı resmî kaynaklar ürün ailesi bilgisi, beta duyurusu veya genel destek kılavuzu seviyesinde. Tam model kodu + TUR CSC + kararlı One UI 9 dağıtım kanıtı yok."
+    },
+    {
+      "country": "Hindistan",
+      "country_code": "IN",
+      "csc": "INS",
+      "official_source_count": 8,
+      "reviewed_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        },
+        {
+          "name": "Samsung regional support",
+          "url": "https://www.samsung.com/in/support/",
+          "source_type": "samsung_official",
+          "purpose": "Check exact regional notices before recording a device."
+        },
+        {
+          "name": "Samsung India — One UI Software Update (One UI 9)",
+          "url": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
+          "source_type": "samsung_official",
+          "purpose": "Regional One UI 9 completed-upgrade model list. The page states it was last updated 2026-12-03. Search-indexed page content includes Galaxy M34, A25, A07, A15, A54, A55, A35, S23 series, A56, A36, S24 series, S24 FE, A57, Z Fold7, Z Flip7, S25 series, S25 FE, and S26 series. Exact device model codes and India CSC are not shown in the extracted notice; therefore no device records were added."
+        },
+        {
+          "name": "Samsung India — One UI 9 completed-upgrade model list",
+          "url": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
+          "source_type": "samsung_official",
+          "purpose": "Family-level regional rollout evidence. Page last updated 2026-12-03; listed model families and completion months are summarized in cihazlar.json. Does not expose exact model codes or a CSC-specific notice."
+        },
+        {
+          "name": "Samsung Newsroom India — One UI 9 rollout announcement",
+          "url": "https://news.samsung.com/in/samsung-begins-official-rollout-of-one-ui-9-bringing-the-latest-galaxy-experiences-to-more-devices",
+          "source_type": "samsung_official",
+          "purpose": "National rollout announcement; states rollout begins with Galaxy S26 series, but does not enumerate INS CSC model numbers."
+        },
+        {
+          "name": "Samsung Newsroom India — One UI 9 Beta",
+          "url": "https://news.samsung.com/in/samsung-launches-one-ui-9-beta-for-galaxy-s26-series-users",
+          "source_type": "samsung_official",
+          "purpose": "Beta announcement dated 13 May 2026; beta participation is not completed stable rollout evidence."
+        },
+        {
+          "name": "Samsung Newsroom India — Galaxy S26 FE",
+          "url": "https://news.samsung.com/in/samsung-launches-galaxy-s26-fe-in-india-bringing-flagship-camera-galaxy-ai-and-powerful-performance",
+          "source_type": "samsung_official",
+          "purpose": "India product launch dated 14 September 2026; states Galaxy S26 FE launches with One UI 9."
+        },
+        {
+          "name": "Samsung India — News & Alerts",
+          "url": "https://www.samsung.com/in/support/newsalert/",
+          "source_type": "samsung_official",
+          "purpose": "Official regional support notice index; no specific One UI 9 INS CSC release evidence located in this research pass."
+        }
+      ],
+      "findings": [
+        {
+          "model_family": "Galaxy S26 / S26+ / S26 Ultra",
+          "evidence": "Samsung Newsroom India rollout announcement; rollout begins 16 September 2026",
+          "classification": "official_rollout_announcement_not_ins_model_specific"
+        },
+        {
+          "model_family": "Galaxy S26 FE",
+          "evidence": "Samsung India says the India product launched with One UI 9 on 14 September 2026",
+          "classification": "ships_with_one_ui_9_not_upgrade_rollout"
+        },
+        {
+          "model_family": "Galaxy S23 family, M34, A25, A07, A15, A54, A55, A35, A56, A36",
+          "evidence": "Samsung India completed-upgrade list dated 3 December 2026",
+          "classification": "regional_model_family_list_no_full_model_code_or_ins_specific_build"
+        }
+      ],
+      "exact_model_csc_stable_records": 0,
+      "conclusion": "Samsung Hindistan sayfası tamamlanmış güncellemeleri model ailesi ve ay seviyesinde listeliyor; tam model kodu + INS CSC özelinde kararlı sürüm satırı yok."
+    }
+  ],
+  "comparison": {
+    "both_have_official_samsung_sources": true,
+    "verified_device_record_count": 0,
+    "common_gap": "Her iki pazarda da listelenen model ailelerini tam model kodu ve aktif CSC'ye bağlayan, tarihli resmî kararlı sürüm kanıtı eksik.",
+    "csc_codes_are_interchangeable": false,
+    "rule": "TUR için INS kaydı veya başka bir CSC kaydı kopyalanamaz. Model kodu ve CSC aynı kaydın kanıt zincirinde bulunmalıdır."
+  },
+  "next_steps": [
+    "Samsung Members veya cihazın resmi yazılım bilgisi üzerinden aktif CSC doğrulaması.",
+    "Tam model koduyla Samsung Türkiye/Hindistan destek ve güncelleme duyurularını eşleştirme.",
+    "Her cihaz için resmî kararlı sürüm tarihi veya resmî sürüm kaydı bulunduğunda cihaz listesine kayıt ekleme."
+  ],
+  "note": "Boş cihaz listeleri desteklenmiyor anlamına gelmez; mevcut resmî kanıtlar bu kayıt standardını karşılamıyor."
+}
