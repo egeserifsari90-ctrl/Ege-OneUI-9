@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "title": "Ege One UI 9 — 22 ülke/bölge genel doğrulama raporu",
+  "checked_at": "2026-12-17",
+  "country_count": 22,
+  "method": "Repository country catalog review. A country or CSC being listed is not proof that any Galaxy model has received One UI 9. Device records require exact model code, active CSC and Samsung official stable-release evidence.",
+  "countries": [
+    {
+      "name": "ABD",
+      "iso_code": "US",
+      "slug": "abd",
+      "csc": "CHA, CCT, TMB, TMK, USC, XAA, ATT, LRA, TFN, VZW, XAR, ACG, AIO",
+      "status": "needs_model_csc_verification",
+      "official_sources": 2,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Kanada",
+      "iso_code": "CA",
+      "slug": "kanada",
+      "csc": "BMC, BWA, ESK, FMC, GLW, RWC, TLS, VMC, VTR, XAC, CHR, KDO",
+      "status": "needs_model_csc_verification",
+      "official_sources": 2,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Güney Kore",
+      "iso_code": "KR",
+      "slug": "guney-kore",
+      "csc": "KTC, LUC, SKC, KOO",
+      "status": "needs_model_csc_verification",
+      "official_sources": 2,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Japonya",
+      "iso_code": "JP",
+      "slug": "japonya",
+      "csc": "DCM, KDI, SBM, SJP, RKT",
+      "status": "needs_model_csc_verification",
+      "official_sources": 2,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Hindistan",
+      "iso_code": "IN",
+      "slug": "hindistan",
+      "csc": "INS",
+      "status": "needs_model_csc_verification",
+      "official_sources": 8,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Birleşik Krallık",
+      "iso_code": "GB",
+      "slug": "birlesik-krallik",
+      "csc": "EUX (Europe-wide channel; not UK-exclusive)",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Vietnam",
+      "iso_code": "VN",
+      "slug": "vietnam",
+      "csc": "XXV",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Kazakistan",
+      "iso_code": "KZ",
+      "slug": "kazakistan",
+      "csc": "SKZ",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Birleşik Arap Emirlikleri",
+      "iso_code": "AE",
+      "slug": "bae",
+      "csc": "XSG",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Tayvan",
+      "iso_code": "TW",
+      "slug": "tayvan",
+      "csc": "BRI, TGY (Hong Kong is separate)",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Suudi Arabistan",
+      "iso_code": "SA",
+      "slug": "suudi-arabistan",
+      "csc": "KSA",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Libya",
+      "iso_code": "LY",
+      "slug": "libya",
+      "csc": "LYS",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Tayland",
+      "iso_code": "TH",
+      "slug": "tayland",
+      "csc": "THL",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Gana",
+      "iso_code": "GH",
+      "slug": "gana",
+      "csc": "ACR",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Rusya",
+      "iso_code": "RU",
+      "slug": "rusya",
+      "csc": "SER",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Meksika",
+      "iso_code": "MX",
+      "slug": "meksika",
+      "csc": "TCE",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Panama",
+      "iso_code": "PA",
+      "slug": "panama",
+      "csc": "TPA",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Hong Kong",
+      "iso_code": null,
+      "slug": "hong-kong",
+      "csc": null,
+      "status": "needs_model_csc_verification",
+      "official_sources": 0,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Güney Afrika",
+      "iso_code": "ZA",
+      "slug": "guney-afrika",
+      "csc": "XFA, XFV",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Endonezya",
+      "iso_code": "ID",
+      "slug": "endonezya",
+      "csc": "XID",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Malezya",
+      "iso_code": "MY",
+      "slug": "malezya",
+      "csc": "XME",
+      "status": "needs_model_csc_verification",
+      "official_sources": 1,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    },
+    {
+      "name": "Türkiye",
+      "iso_code": null,
+      "slug": "turkiye",
+      "csc": null,
+      "status": "needs_model_csc_verification",
+      "official_sources": 0,
+      "model_evidence_status": "requires_exact_model_csc_official_release_verification"
+    }
+  ],
+  "global_findings": {
+    "country_catalog_entries": 22,
+    "device_records_in_generated_catalog": 0,
+    "hong_kong_country_file_records": 37,
+    "india_exact_model_csc_records": 0,
+    "turkey_exact_model_csc_records": 0,
+    "other_country_device_files": "Created as empty evidence templates; do not infer unsupported status.",
+    "csc_mapping_caveats": [
+      "EUX is a multi-country Europe channel, not UK-only.",
+      "TGY appears in Taiwan and Hong Kong tracking; keep country scope distinct.",
+      "CSC lists define tracking scope only and do not prove update availability."
+    ]
+  },
+  "data_quality_actions": [
+    "Re-run scripts/sync-country-data.py after source changes so sistem/ulke-verileri.json and sistem/cihaz-verileri.json reflect current country files.",
+    "Review country Markdown files whose ISO/CSC metadata is not being picked up by the generator, including Hong Kong and Türkiye.",
+    "Do not copy device records between countries without matching exact model and active CSC evidence.",
+    "Keep beta, product launch and generic support pages separate from stable rollout records."
+  ],
+  "note": "The generated central catalog last shows device_count 0 and predates the latest country-file updates; the Hong Kong country file contains 37 entries. Central catalog must be regenerated before it can be treated as current."
+}
