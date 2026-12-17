@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "country": "ABD",
+  "country_code": "US",
+  "sources": [
+    {
+      "name": "Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/",
+      "source_type": "samsung_official",
+      "purpose": "Search for global product and software announcements; not itself model-level rollout evidence."
+    },
+    {
+      "name": "Samsung Support",
+      "url": "https://www.samsung.com/us/support/",
+      "source_type": "samsung_official",
+      "purpose": "Regional support and model-specific notices where available; verify exact page before adding a device."
+    }
+  ],
+  "note": "These are official research entry points only. Do not treat them as proof of model eligibility."
+}
