@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "country": "Kanada",
+  "country_code": "CA",
+  "devices": [],
+  "required_fields_for_new_record": [
+    "device_name",
+    "model_code",
+    "csc",
+    "one_ui_version",
+    "status",
+    "official_source_url",
+    "source_date",
+    "checked_at"
+  ],
+  "allowed_status_values": [
+    "unknown",
+    "announced",
+    "rolling_out",
+    "completed",
+    "not_supported"
+  ],
+  "note": "Empty means no exact model/CSC rollout entry has been verified yet; it does not mean unsupported."
+}
