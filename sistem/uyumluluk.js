@@ -51,9 +51,11 @@ function hasModelEvidence(device) {
 
   return Boolean(
     typeof device.model_code === "string" &&
-    device.model_code.trim() &&
+    /^SM-[A-Z0-9]+$/.test(device.model_code.trim()) &&
     typeof device.csc === "string" &&
-    device.csc.trim() &&
+    /^[A-Z0-9]{3}$/.test(device.csc.trim()) &&
+    typeof device.source_date === "string" &&
+    /^20\d{2}-\d{2}-\d{2}$/.test(device.source_date) &&
     isOfficialSamsungUrl(getSourceUrl(device)) &&
     sourceIsOfficial
   );

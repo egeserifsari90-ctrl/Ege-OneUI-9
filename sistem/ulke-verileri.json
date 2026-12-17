@@ -483,7 +483,7 @@
       "slug": "hong-kong",
       "iso_code": "HK",
       "csc": "TGY",
-      "evidence_summary": "Samsung Hong Kong'un 9 Aralık 2026 tarihli resmî One UI 9.0 duyurusunun “Update Completed” tablosunda 64 model kodu yer alır. Aşağıdaki yapılandırılmış kayıtlar bu tabloyla model kodu ve tamamlanma tarihi düzeyinde eşleştirilmiştir. Bu kayıtlar yalnızca Hong Kong/TGY bölgesi içindir.",
+      "evidence_summary": "Samsung Hong Kong'un 9 Aralık 2026 tarihli resmî duyurusunun Update Completed tablosunda 64 model ve tarih yer alır. Kanıt Hong Kong/TGY ile sınırlıdır.",
       "status": "needs_model_csc_verification",
       "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
       "structured_data_path": "ulkeler/HK",
@@ -492,10 +492,11 @@
       ],
       "official_sources": [
         {
-          "name": "Samsung Global Newsroom",
-          "url": "https://news.samsung.com/global/",
+          "name": "Samsung Hong Kong — One UI 9.0 Update Notice",
+          "url": "https://www.samsung.com/hk_en/support/newsalert/129982/",
           "source_type": "samsung_official",
-          "purpose": "Research entry point only; not model-level proof."
+          "purpose": "64 model and completion date table; Hong Kong/TGY only.",
+          "published_date": "2026-12-09"
         }
       ]
     },
