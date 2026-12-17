@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "country": "Güney Kore",
+  "country_code": "KR",
+  "csc_codes": [
+    "KTC",
+    "LUC",
+    "SKC",
+    "KOO"
+  ],
+  "note": "Tracking scope only; not evidence of model-level update availability."
+}
