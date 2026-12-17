@@ -21,3 +21,13 @@ Bu sistem **ülke dosyalarının kendilerini otomatik olarak taramaz**; JSON ver
 - Bir ülkenin kaydı tüm modellerin güncellendiğini göstermez.
 - Türkiye/TUR gibi doğrulanmamış ülke-model eşleşmeleri "bilinmiyor" olarak kalır.
 - Bu depo firmware/ROM dosyası sunmaz ve kurulum talimatı içermez.
+
+
+## Otomatik ülke eşitleme
+
+GitHub Actions, `ulkeler/*.md` dosyalarındaki ülke kayıtlarını ve `ulkeler/README.md` içindeki bağlantı dizinini okuyarak `sistem/ulke-verileri.json` dosyasını üretir. Ülke Markdown dosyası eklendiğinde/değiştiğinde otomatik çalışır; ayrıca her gün zamanlanmış kontrol ve Actions sekmesinden elle çalıştırma vardır.
+
+- Ülke kataloğu üretim betiği: [scripts/sync-country-data.py](./scripts/sync-country-data.py)
+- Workflow: [.github/workflows/sync-country-data.yml](./.github/workflows/sync-country-data.yml)
+
+Not: Yeni ülke Markdown dosyasını eklerken `ulkeler/README.md` dizinine de bağlantı ekleyin. Otomatik işlem ülke dosyalarının içeriğini tarar; model güncelleme durumunu kendiliğinden doğrulamaz. Bunun için Samsung'un resmî model + CSC sürüm kanıtı gerekir.
