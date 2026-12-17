@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:56:29.970939+00:00",
+  "generated_at": "2026-12-17T17:00:39.214141+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -481,11 +481,23 @@
       "name": "Hong Kong",
       "file": "hong-kong.md",
       "slug": "hong-kong",
-      "iso_code": null,
-      "csc": null,
-      "evidence_summary": null,
+      "iso_code": "HK",
+      "csc": "TGY",
+      "evidence_summary": "Samsung Hong Kong'un model ve tarih bazlı One UI 9.0 duyurusu yapılandırılmış cihaz kayıtlarının kaynağıdır; kayıtlar yalnızca Hong Kong pazarı için geçerlidir.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/HK",
+      "structured_csc_codes": [
+        "TGY"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Güney Afrika",
@@ -558,11 +570,66 @@
       "name": "Türkiye",
       "file": "turkiye.md",
       "slug": "turkiye",
-      "iso_code": null,
-      "csc": null,
-      "evidence_summary": null,
+      "iso_code": "TR",
+      "csc": "TUR",
+      "evidence_summary": "Samsung Türkiye'nin bölgesel One UI bilgileri izlenmektedir; tam model kodu ve TUR CSC ile kararlı sürüm kanıtı bulunmadığından cihaz kaydı eklenmemiştir.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/TR",
+      "structured_csc_codes": [
+        {
+          "code": "TUR",
+          "label": "Türkiye",
+          "scope": "Turkey sales region",
+          "status": "listed_as_primary_market_code",
+          "note": "CSC code alone does not establish a device's update eligibility. Confirm the active CSC and complete model code on the device."
+        }
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Türkiye One UI",
+          "url": "https://www.samsung.com/tr/one-ui/",
+          "source_type": "samsung_official",
+          "use": "General One UI information; not a model-specific deployment record."
+        },
+        {
+          "name": "Samsung Türkiye Support",
+          "url": "https://www.samsung.com/tr/support/",
+          "source_type": "samsung_official",
+          "use": "Device-specific support and software update guidance."
+        },
+        {
+          "name": "Samsung Members",
+          "url": "https://www.samsung.com/tr/apps/samsung-members/",
+          "source_type": "samsung_official",
+          "use": "Regional announcements and device update notices."
+        },
+        {
+          "name": "Samsung Newsroom Türkiye — Galaxy S26 One UI 9 Beta duyurusu",
+          "url": "https://news.samsung.com/tr/samsungdan-galaxy-s26-serisi-icin-one-ui-9-beta-guncellemesi",
+          "source_type": "samsung_official",
+          "use": "20 Mayıs 2026 tarihli beta duyurusu; beta programının belirli pazarlarda başlayacağını ve Türkiye zamanlamasının o tarihte belli olmadığını belirtir. Kararlı TUR dağıtım kaydı değildir."
+        },
+        {
+          "name": "Samsung Türkiye — Galaxy yazılım güncelleme kılavuzu",
+          "url": "https://www.samsung.com/tr/support/mobile-devices/how-to-update-your-samsung-galaxy-phone-or-tablet/",
+          "source_type": "samsung_official",
+          "use": "12 Kasım 2026 güncellenmiş genel güncelleme kontrol kılavuzu; cihaz/model bazlı sürüm kaydı içermez."
+        },
+        {
+          "name": "Samsung Türkiye — Güncelmiyiz kullanım açıklaması",
+          "url": "https://www.samsung.com/tr/support/mobile-devices/guncelmiyizcom-nedir-ve-nasil-kullanilir/",
+          "source_type": "samsung_official",
+          "use": "13 Ağustos 2026 güncellenmiş açıklama; model bazında güncel ve planlanan yazılım sürümünün nasıl kontrol edileceğini açıklar. Bu sayfanın kendisi One UI 9 model dağıtım listesi değildir."
+        },
+        {
+          "name": "Samsung Newsroom Türkiye — One UI 9.5 Beta",
+          "url": "https://news.samsung.com/tr/samsung-one-ui-9-5-beta-programini-baslatti",
+          "source_type": "samsung_official",
+          "use": "19 Kasım 2026 tarihli One UI 9.5 beta programı duyurusu; One UI 9 için model/CSC bazlı kararlı dağıtım kaydı değildir.",
+          "evidence_class": "later_beta_announcement"
+        }
+      ]
     }
   ]
 }
