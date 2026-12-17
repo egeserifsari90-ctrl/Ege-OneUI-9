@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "country": "Türkiye",
+  "country_code": "TR",
+  "sources": [
+    {
+      "name": "Samsung Türkiye One UI",
+      "url": "https://www.samsung.com/tr/one-ui/",
+      "source_type": "samsung_official",
+      "use": "General One UI information; not a model-specific deployment record."
+    },
+    {
+      "name": "Samsung Türkiye Support",
+      "url": "https://www.samsung.com/tr/support/",
+      "source_type": "samsung_official",
+      "use": "Device-specific support and software update guidance."
+    },
+    {
+      "name": "Samsung Members",
+      "url": "https://www.samsung.com/tr/apps/samsung-members/",
+      "source_type": "samsung_official",
+      "use": "Regional announcements and device update notices."
+    }
+  ],
+  "verification_requirement": "A One UI 9.0 Turkey rollout entry requires the exact model code and a Samsung official notice or the device's official update record. Generic marketing pages are not sufficient."
+}
