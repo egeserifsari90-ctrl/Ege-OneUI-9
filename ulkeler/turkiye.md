@@ -31,3 +31,11 @@ Bu nedenle aşağıdaki model bazlı tabloyu, Türkiye'de güncelleme tamamland�
 - [Samsung Türkiye — Samsung Members bilgileri](https://www.samsung.com/tr/apps/samsung-members/)
 
 **Önemli:** Başka ülkede güncelleme almış bir cihazın Türkiye varyantı otomatik olarak güncelleme almış kabul edilmez. Türkiye'ye ait kanıt oluşana kadar durum **Bilinmiyor** olarak kalır.
+
+
+## Yapılandırılmış Türkiye dosyaları
+
+- [Türkiye veri klasörü](./TR/README.md)
+- [Cihaz kayıtları (JSON)](./TR/cihazlar.json)
+- [CSC bilgileri (JSON)](./TR/csc.json)
+- [Resmî kaynaklar (JSON)](./TR/kaynaklar.json)
