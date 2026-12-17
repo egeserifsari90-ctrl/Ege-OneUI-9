@@ -1,140 +1,230 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-17",
+  "schema_version": 2,
+  "generated_at": "2026-12-17T16:21:10.604201+00:00",
   "project": "Ege One UI 9.0",
-  "note": "Country markdown pages are editorial records. Presence of a country file does not confirm every model is updated there. Exact model + CSC + official release evidence is required.",
+  "source": "ulkeler/*.md plus ulkeler/README.md",
+  "country_count": 22,
+  "note": "Country catalog only. This does not imply all Samsung devices in a country are updated.",
   "countries": [
     {
-      "slug": "abd",
+      "name": "ABD",
       "file": "abd.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/abd.md",
-      "status": "needs_model_csc_verification"
+      "slug": "abd",
+      "iso_code": "US",
+      "csc": "CHA, CCT, TMB, TMK, USC, XAA, ATT, LRA, TFN, VZW, XAR, ACG, AIO",
+      "evidence_summary": "Samsung One UI 9 beta program markets announcement includes the U.S.; stable rollout records are also tracked for several U.S. CSC channels.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "bae",
-      "file": "bae.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/bae.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "birlesik-krallik",
-      "file": "birlesik-krallik.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/birlesik-krallik.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "endonezya",
-      "file": "endonezya.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/endonezya.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "gana",
-      "file": "gana.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/gana.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "guney-afrika",
-      "file": "guney-afrika.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/guney-afrika.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "guney-kore",
-      "file": "guney-kore.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/guney-kore.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "hindistan",
-      "file": "hindistan.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/hindistan.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "hong-kong",
-      "file": "hong-kong.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/hong-kong.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "japonya",
-      "file": "japonya.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/japonya.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "kanada",
+      "name": "Kanada",
       "file": "kanada.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/kanada.md",
-      "status": "needs_model_csc_verification"
+      "slug": "kanada",
+      "iso_code": "CA",
+      "csc": "BMC, BWA, ESK, FMC, GLW, RWC, TLS, VMC, VTR, XAC, CHR, KDO",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for Canadian CSC channels.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "kazakistan",
-      "file": "kazakistan.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/kazakistan.md",
-      "status": "needs_model_csc_verification"
+      "name": "Güney Kore",
+      "file": "guney-kore.md",
+      "slug": "guney-kore",
+      "iso_code": "KR",
+      "csc": "KTC, LUC, SKC, KOO",
+      "evidence_summary": "Samsung's beta-program announcement names Korea; tracker records stable firmware for Korean channels.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "libya",
-      "file": "libya.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/libya.md",
-      "status": "needs_model_csc_verification"
+      "name": "Japonya",
+      "file": "japonya.md",
+      "slug": "japonya",
+      "iso_code": "JP",
+      "csc": "DCM, KDI, SBM, SJP, RKT",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for Japanese carrier channels.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "malezya",
-      "file": "malezya.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/malezya.md",
-      "status": "needs_model_csc_verification"
+      "name": "Hindistan",
+      "file": "hindistan.md",
+      "slug": "hindistan",
+      "iso_code": "IN",
+      "csc": "INS",
+      "evidence_summary": "Samsung's beta-program announcement names India; tracker records One UI 9 firmware for INS.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "meksika",
-      "file": "meksika.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/meksika.md",
-      "status": "needs_model_csc_verification"
+      "name": "Birleşik Krallık",
+      "file": "birlesik-krallik.md",
+      "slug": "birlesik-krallik",
+      "iso_code": "GB",
+      "csc": "EUX (Europe-wide channel; not UK-exclusive)",
+      "evidence_summary": "Samsung's beta-program announcement names the U.K. A distinct UK-only stable CSC record was not established in the source used here.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     },
     {
-      "slug": "panama",
-      "file": "panama.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/panama.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "rusya",
-      "file": "rusya.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/rusya.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "suudi-arabistan",
-      "file": "suudi-arabistan.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/suudi-arabistan.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "tayland",
-      "file": "tayland.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/tayland.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "tayvan",
-      "file": "tayvan.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/tayvan.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "turkiye",
-      "file": "turkiye.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/turkiye.md",
-      "status": "needs_model_csc_verification"
-    },
-    {
-      "slug": "vietnam",
+      "name": "Vietnam",
       "file": "vietnam.md",
-      "github_url": "https://github.com/egeserifsari90-ctrl/Ege-OneUI-9/blob/main/ulkeler/vietnam.md",
-      "status": "needs_model_csc_verification"
+      "slug": "vietnam",
+      "iso_code": "VN",
+      "csc": "XXV",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for XXV.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Kazakistan",
+      "file": "kazakistan.md",
+      "slug": "kazakistan",
+      "iso_code": "KZ",
+      "csc": "SKZ",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for SKZ.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Birleşik Arap Emirlikleri",
+      "file": "bae.md",
+      "slug": "bae",
+      "iso_code": "AE",
+      "csc": "XSG",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for XSG.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Tayvan",
+      "file": "tayvan.md",
+      "slug": "tayvan",
+      "iso_code": "TW",
+      "csc": "BRI, TGY (Hong Kong is separate)",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for BRI.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Suudi Arabistan",
+      "file": "suudi-arabistan.md",
+      "slug": "suudi-arabistan",
+      "iso_code": "SA",
+      "csc": "KSA",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for KSA.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Libya",
+      "file": "libya.md",
+      "slug": "libya",
+      "iso_code": "LY",
+      "csc": "LYS",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for LYS.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Tayland",
+      "file": "tayland.md",
+      "slug": "tayland",
+      "iso_code": "TH",
+      "csc": "THL",
+      "evidence_summary": "Samsung regional beta/rollout reporting and firmware tracker records identify Thailand channels; model-by-model confirmation is still required.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Gana",
+      "file": "gana.md",
+      "slug": "gana",
+      "iso_code": "GH",
+      "csc": "ACR",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for ACR.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Rusya",
+      "file": "rusya.md",
+      "slug": "rusya",
+      "iso_code": "RU",
+      "csc": "SER",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for SER.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Meksika",
+      "file": "meksika.md",
+      "slug": "meksika",
+      "iso_code": "MX",
+      "csc": "TCE",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for TCE.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Panama",
+      "file": "panama.md",
+      "slug": "panama",
+      "iso_code": "PA",
+      "csc": "TPA",
+      "evidence_summary": "Regional firmware tracker records One UI 9 builds for TPA.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Hong Kong",
+      "file": "hong-kong.md",
+      "slug": "hong-kong",
+      "iso_code": null,
+      "csc": null,
+      "evidence_summary": null,
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Güney Afrika",
+      "file": "guney-afrika.md",
+      "slug": "guney-afrika",
+      "iso_code": "ZA",
+      "csc": "XFA, XFV",
+      "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XFA/XFV channels.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Endonezya",
+      "file": "endonezya.md",
+      "slug": "endonezya",
+      "iso_code": "ID",
+      "csc": "XID",
+      "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XID.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Malezya",
+      "file": "malezya.md",
+      "slug": "malezya",
+      "iso_code": "MY",
+      "csc": "XME",
+      "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XME.",
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+    },
+    {
+      "name": "Türkiye",
+      "file": "turkiye.md",
+      "slug": "turkiye",
+      "iso_code": null,
+      "csc": null,
+      "evidence_summary": null,
+      "status": "needs_model_csc_verification",
+      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
     }
   ]
 }
