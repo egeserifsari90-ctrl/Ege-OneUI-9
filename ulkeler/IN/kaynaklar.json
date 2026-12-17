@@ -14,7 +14,13 @@
       "url": "https://www.samsung.com/in/support/",
       "source_type": "samsung_official",
       "purpose": "Check exact regional notices before recording a device."
+    },
+    {
+      "name": "Samsung India — One UI Software Update (One UI 9)",
+      "url": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
+      "source_type": "samsung_official",
+      "purpose": "Regional One UI 9 completed-upgrade model list. The page states it was last updated 2026-12-03. Search-indexed page content includes Galaxy M34, A25, A07, A15, A54, A55, A35, S23 series, A56, A36, S24 series, S24 FE, A57, Z Fold7, Z Flip7, S25 series, S25 FE, and S26 series. Exact device model codes and India CSC are not shown in the extracted notice; therefore no device records were added."
     }
   ],
-  "note": "General landing pages are not rollout evidence."
+  "note": "Samsung India's official One UI 9 page confirms a regional completed-upgrade model list, but the extracted public notice does not expose exact model codes or CSC-specific release evidence. Device records remain empty until exact model + INS CSC evidence is available."
 }
