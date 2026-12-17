@@ -7,7 +7,7 @@ const valid = {
   one_ui_version: "9.0", status: "completed",
   official_source_url: "https://www.samsung.com/tr/support/",
   source_type: "samsung_official",
-  source_date: "2026-12-17", source_type: "samsung_official", country_slug: "turkiye"
+  source_date: "2026-12-17", country_slug: "turkiye"
 };
 
 test("only accepts HTTPS Samsung domains", () => {
