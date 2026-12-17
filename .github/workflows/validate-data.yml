@@ -1,0 +1,42 @@
+name: Validate One UI data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sistem/**"
+      - "ulkeler/**/*.json"
+      - "ulkeler/*.md"
+      - "tests/**"
+      - ".github/workflows/validate-data.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "sistem/**"
+      - "ulkeler/**/*.json"
+      - "ulkeler/*.md"
+      - "tests/**"
+      - ".github/workflows/validate-data.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test compatibility engine
+        run: node --test tests/uyumluluk.test.js
+      - name: Validate JSON catalogs
+        run: python -m unittest tests.test_catalog_schema -v
