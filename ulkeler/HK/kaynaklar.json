@@ -4,11 +4,13 @@
   "country_code": "HK",
   "sources": [
     {
-      "name": "Samsung Global Newsroom",
-      "url": "https://news.samsung.com/global/",
+      "name": "Samsung Hong Kong — One UI 9.0 Update Notice",
+      "url": "https://www.samsung.com/hk_en/support/newsalert/129982/",
       "source_type": "samsung_official",
-      "purpose": "Research entry point only; not model-level proof."
+      "purpose": "Official model number and completed rollout date table; 64 entries.",
+      "published_date": "2026-12-09",
+      "market_scope": "Hong Kong/TGY only"
     }
   ],
-  "note": "General landing page is not rollout evidence."
+  "note": "Official Hong Kong support notice. Samsung notes availability and schedules may vary by country and network operator."
 }
