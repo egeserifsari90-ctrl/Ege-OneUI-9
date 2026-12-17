@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:43:03.669895+00:00",
+  "generated_at": "2026-12-17T16:43:30.598375+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -194,7 +194,11 @@
       "csc": "XXV",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for XXV.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/VN",
+      "structured_csc_codes": [
+        "XXV"
+      ]
     },
     {
       "name": "Kazakistan",
