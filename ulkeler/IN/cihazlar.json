@@ -20,10 +20,12 @@
     "completed",
     "not_supported"
   ],
-  "note": "No model records created: official Samsung India page is a family-level completed-upgrade list; exact model code and INS-specific release evidence still required. This is not evidence that other models are unsupported.",
+  "note": "These are model-family records from Samsung India's completed-upgrade page, not device_code/CSC-qualified entries. Exact model-code and INS CSC release evidence is still required before creating records in devices[].",
   "research_summary": {
+    "source": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
     "source_page_last_updated": "2026-12-03",
-    "regional_models_listed_as_completed": [
+    "statement": "Samsung India identifies the following 28 Galaxy model families as having completed the One UI 9 upgrade, with the month shown.",
+    "completed_model_families": [
       {
         "device_name": "Galaxy M34",
         "month": "December 2026"
@@ -71,9 +73,72 @@
       {
         "device_name": "Galaxy A36",
         "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy Z Fold6",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy Z Flip6",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S24 Ultra",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S24+",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S24",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S24 FE",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy A57",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy Z Fold7",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy Z Flip7",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S25 Ultra",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S25+",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S25",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S25 FE",
+        "month": "October 2026"
+      },
+      {
+        "device_name": "Galaxy S26 Ultra",
+        "month": "September 2026"
+      },
+      {
+        "device_name": "Galaxy S26+",
+        "month": "September 2026"
+      },
+      {
+        "device_name": "Galaxy S26",
+        "month": "September 2026"
       }
     ],
-    "verification_caveat": "Samsung India page supports regional model family and completed-upgrade month, but not full model code and exact INS CSC-specific release. Do not create model_code/CSC device entries from this page alone.",
-    "source": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/"
+    "verification_limit": "The page identifies retail model families and completion months only. It does not state India model numbers or INS CSC per individual device."
   }
 }
