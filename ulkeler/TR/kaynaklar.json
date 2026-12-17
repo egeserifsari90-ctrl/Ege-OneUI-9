@@ -38,6 +38,13 @@
       "url": "https://www.samsung.com/tr/support/mobile-devices/guncelmiyizcom-nedir-ve-nasil-kullanilir/",
       "source_type": "samsung_official",
       "use": "13 Ağustos 2026 güncellenmiş açıklama; model bazında güncel ve planlanan yazılım sürümünün nasıl kontrol edileceğini açıklar. Bu sayfanın kendisi One UI 9 model dağıtım listesi değildir."
+    },
+    {
+      "name": "Samsung Newsroom Türkiye — One UI 9.5 Beta",
+      "url": "https://news.samsung.com/tr/samsung-one-ui-9-5-beta-programini-baslatti",
+      "source_type": "samsung_official",
+      "use": "19 Kasım 2026 tarihli One UI 9.5 beta programı duyurusu; One UI 9 için model/CSC bazlı kararlı dağıtım kaydı değildir.",
+      "evidence_class": "later_beta_announcement"
     }
   ],
   "verification_requirement": "Do not infer a TUR software release from a product-family marketing page, beta program or another country's CSC. Add a device record only after full model code, active CSC TUR and a dated official Samsung stable-update record are all evidenced.",
@@ -58,5 +65,15 @@
       "finding": "The reviewed official Turkey sources do not provide an exact full model code + active TUR CSC stable-rollout record in a dated release notice.",
       "classification": "not_verified"
     }
-  ]
+  ],
+  "research_review": {
+    "checked_at": "2026-12-17",
+    "scope": "Samsung official Turkey pages reviewed for One UI 9 and update availability.",
+    "summary": "Current official pages reviewed include a product-family launch statement, a One UI 9 beta announcement, a later One UI 9.5 beta announcement, and generic update guidance. None supplies a dated stable One UI 9 rollout record for a full model code with active TUR CSC.",
+    "next_evidence_needed": [
+      "exact full model code",
+      "active TUR CSC",
+      "official stable One UI 9 release record or device-specific official update notice"
+    ]
+  }
 }
