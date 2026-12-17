@@ -854,5 +854,9 @@
     "not_supported"
   ],
   "note": "Hong Kong/TGY evidence only. Samsung notes eligible models and schedules may vary by device model, country and network operator; do not infer availability for other CSC regions.",
-  "notice_scope": "All model rows in Samsung Hong Kong's official 'Update Completed' table dated 2026-12-09; 64 unique model codes, checked against model number and release date."
+  "notice_scope": "All model rows in Samsung Hong Kong's official 'Update Completed' table dated 2026-12-09; 64 unique model codes, checked against model number and release date.",
+  "notice_url": "https://www.samsung.com/hk_en/support/newsalert/129982/",
+  "notice_date": "2026-12-09",
+  "notice_section": "Update Completed",
+  "notice_rows_count": 64
 }
