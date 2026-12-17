@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:42:39.519443+00:00",
+  "generated_at": "2026-12-17T16:42:48.036354+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -94,7 +94,27 @@
       "evidence_summary": "Samsung's beta-program announcement names Korea; tracker records stable firmware for Korean channels.",
       "status": "needs_model_csc_verification",
       "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
-      "structured_data_path": "ulkeler/KR"
+      "structured_data_path": "ulkeler/KR",
+      "structured_csc_codes": [
+        "KTC",
+        "LUC",
+        "SKC",
+        "KOO"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        },
+        {
+          "name": "Samsung regional support",
+          "url": "https://www.samsung.com/kr/support/",
+          "source_type": "samsung_official",
+          "purpose": "Check exact regional notices before recording a device."
+        }
+      ]
     },
     {
       "name": "Japonya",
@@ -104,7 +124,8 @@
       "csc": "DCM, KDI, SBM, SJP, RKT",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for Japanese carrier channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/JP"
     },
     {
       "name": "Hindistan",
