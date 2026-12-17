@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T16:43:38.750087+00:00",
+  "generated_at": "2026-12-17T16:44:23.841797+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
@@ -184,7 +184,19 @@
       "csc": "EUX (Europe-wide channel; not UK-exclusive)",
       "evidence_summary": "Samsung's beta-program announcement names the U.K. A distinct UK-only stable CSC record was not established in the source used here.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/GB",
+      "structured_csc_codes": [
+        "EUX"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Vietnam",
@@ -198,6 +210,14 @@
       "structured_data_path": "ulkeler/VN",
       "structured_csc_codes": [
         "XXV"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
       ]
     },
     {
@@ -208,7 +228,19 @@
       "csc": "SKZ",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for SKZ.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/KZ",
+      "structured_csc_codes": [
+        "SKZ"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Birleşik Arap Emirlikleri",
@@ -218,7 +250,19 @@
       "csc": "XSG",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for XSG.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/AE",
+      "structured_csc_codes": [
+        "XSG"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Tayvan",
@@ -228,7 +272,20 @@
       "csc": "BRI, TGY (Hong Kong is separate)",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for BRI.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/TW",
+      "structured_csc_codes": [
+        "BRI",
+        "TGY"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Suudi Arabistan",
@@ -238,7 +295,19 @@
       "csc": "KSA",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for KSA.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/SA",
+      "structured_csc_codes": [
+        "KSA"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Libya",
@@ -248,7 +317,19 @@
       "csc": "LYS",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for LYS.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/LY",
+      "structured_csc_codes": [
+        "LYS"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Tayland",
@@ -258,7 +339,19 @@
       "csc": "THL",
       "evidence_summary": "Samsung regional beta/rollout reporting and firmware tracker records identify Thailand channels; model-by-model confirmation is still required.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/TH",
+      "structured_csc_codes": [
+        "THL"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Gana",
@@ -268,7 +361,19 @@
       "csc": "ACR",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for ACR.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/GH",
+      "structured_csc_codes": [
+        "ACR"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Rusya",
@@ -278,7 +383,19 @@
       "csc": "SER",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for SER.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/RU",
+      "structured_csc_codes": [
+        "SER"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Meksika",
@@ -288,7 +405,19 @@
       "csc": "TCE",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for TCE.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/MX",
+      "structured_csc_codes": [
+        "TCE"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Panama",
@@ -298,7 +427,19 @@
       "csc": "TPA",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for TPA.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/PA",
+      "structured_csc_codes": [
+        "TPA"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Hong Kong",
@@ -318,7 +459,20 @@
       "csc": "XFA, XFV",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XFA/XFV channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/ZA",
+      "structured_csc_codes": [
+        "XFA",
+        "XFV"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Endonezya",
@@ -328,7 +482,19 @@
       "csc": "XID",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XID.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/ID",
+      "structured_csc_codes": [
+        "XID"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Malezya",
@@ -338,7 +504,19 @@
       "csc": "XME",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XME.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence.",
+      "structured_data_path": "ulkeler/MY",
+      "structured_csc_codes": [
+        "XME"
+      ],
+      "official_sources": [
+        {
+          "name": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/",
+          "source_type": "samsung_official",
+          "purpose": "Research entry point only; not model-level proof."
+        }
+      ]
     },
     {
       "name": "Türkiye",
