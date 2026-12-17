@@ -1,8 +1,8 @@
 {
-  "schema_version": 2,
-  "generated_at": "2026-12-17T16:30:18.118564+00:00",
+  "schema_version": 3,
+  "generated_at": "2026-12-17T16:31:47.991777+00:00",
   "project": "Ege One UI 9.0",
-  "source": "ulkeler/*.md plus ulkeler/README.md",
+  "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
   "note": "Country catalog only. This does not imply all Samsung devices in a country are updated.",
   "countries": [
@@ -14,7 +14,7 @@
       "csc": "CHA, CCT, TMB, TMK, USC, XAA, ATT, LRA, TFN, VZW, XAR, ACG, AIO",
       "evidence_summary": "Samsung One UI 9 beta program markets announcement includes the U.S.; stable rollout records are also tracked for several U.S. CSC channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Kanada",
@@ -24,7 +24,7 @@
       "csc": "BMC, BWA, ESK, FMC, GLW, RWC, TLS, VMC, VTR, XAC, CHR, KDO",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for Canadian CSC channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Güney Kore",
@@ -34,7 +34,7 @@
       "csc": "KTC, LUC, SKC, KOO",
       "evidence_summary": "Samsung's beta-program announcement names Korea; tracker records stable firmware for Korean channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Japonya",
@@ -44,7 +44,7 @@
       "csc": "DCM, KDI, SBM, SJP, RKT",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for Japanese carrier channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Hindistan",
@@ -54,7 +54,7 @@
       "csc": "INS",
       "evidence_summary": "Samsung's beta-program announcement names India; tracker records One UI 9 firmware for INS.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Birleşik Krallık",
@@ -64,7 +64,7 @@
       "csc": "EUX (Europe-wide channel; not UK-exclusive)",
       "evidence_summary": "Samsung's beta-program announcement names the U.K. A distinct UK-only stable CSC record was not established in the source used here.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Vietnam",
@@ -74,7 +74,7 @@
       "csc": "XXV",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for XXV.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Kazakistan",
@@ -84,7 +84,7 @@
       "csc": "SKZ",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for SKZ.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Birleşik Arap Emirlikleri",
@@ -94,7 +94,7 @@
       "csc": "XSG",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for XSG.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Tayvan",
@@ -104,7 +104,7 @@
       "csc": "BRI, TGY (Hong Kong is separate)",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for BRI.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Suudi Arabistan",
@@ -114,7 +114,7 @@
       "csc": "KSA",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for KSA.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Libya",
@@ -124,7 +124,7 @@
       "csc": "LYS",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for LYS.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Tayland",
@@ -134,7 +134,7 @@
       "csc": "THL",
       "evidence_summary": "Samsung regional beta/rollout reporting and firmware tracker records identify Thailand channels; model-by-model confirmation is still required.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Gana",
@@ -144,7 +144,7 @@
       "csc": "ACR",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for ACR.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Rusya",
@@ -154,7 +154,7 @@
       "csc": "SER",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for SER.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Meksika",
@@ -164,7 +164,7 @@
       "csc": "TCE",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for TCE.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Panama",
@@ -174,7 +174,7 @@
       "csc": "TPA",
       "evidence_summary": "Regional firmware tracker records One UI 9 builds for TPA.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Hong Kong",
@@ -184,7 +184,7 @@
       "csc": null,
       "evidence_summary": null,
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Güney Afrika",
@@ -194,7 +194,7 @@
       "csc": "XFA, XFV",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XFA/XFV channels.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Endonezya",
@@ -204,7 +204,7 @@
       "csc": "XID",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XID.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Malezya",
@@ -214,7 +214,7 @@
       "csc": "XME",
       "evidence_summary": "Regional firmware tracker lists One UI 9 build records for XME.",
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     },
     {
       "name": "Türkiye",
@@ -224,7 +224,7 @@
       "csc": null,
       "evidence_summary": null,
       "status": "needs_model_csc_verification",
-      "verification_policy": "A country page does not confirm every model; require exact model + CSC + Samsung official release evidence."
+      "verification_policy": "Require exact model + active CSC + Samsung official release evidence."
     }
   ]
 }
