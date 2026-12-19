@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T10:39:15.044411+00:00",
+  "generated_at": "2026-12-19T10:09:44.342058+00:00",
   "project": "Ege One UI 9.0",
   "source": "ulkeler/*.md, ulkeler/*/cihazlar.json, csc.json and kaynaklar.json",
   "country_count": 22,
