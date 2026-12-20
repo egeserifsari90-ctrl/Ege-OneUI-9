@@ -3,8 +3,8 @@
   "country": "Türkiye",
   "country_code": "TR",
   "csc": "TUR",
-  "generated_at": "2026-12-17",
-  "note": "Türkiye/TUR için model bazlı kararlı One UI 9 dağıtımı bu incelemede resmî kaynaklarla doğrulanamadı. devices[] boş olması desteklenmediği anlamına gelmez. Hong Kong/TGY veya başka CSC kayıtlarından TUR sonucu çıkarılamaz.",
+  "generated_at": "2026-12-20",
+  "note": "Türkiye/TUR One UI 9 kararlı dağıtımı için model+CSC+tarihli resmî kanıt ayrı doğrulanır. Bu dosyadaki model kataloğu uyumluluk onayı değildir.",
   "devices": [],
   "required_fields_for_new_record": [
     "device_name",
@@ -23,7 +23,7 @@
     "completed",
     "not_supported"
   ],
-  "research_checked_at": "2026-12-17",
+  "research_checked_at": "2026-12-20",
   "research_summary": {
     "sources_reviewed": [
       {
@@ -47,10 +47,342 @@
       "Samsung Türkiye's One UI 9 product page names Galaxy Z Fold8 Ultra, Galaxy Z Fold8 and Galaxy Z Flip8 as the first devices, but does not give Turkey-specific model codes or stable-release dates.",
       "Samsung Newsroom Türkiye's 20 May 2026 announcement concerns the Galaxy S26 beta; it is not proof of stable rollout to TUR CSC devices.",
       "The general Samsung Turkey update guide explains how to check updates but does not list One UI 9 releases by model.",
-      "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi."
+      "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi.",
+      "2026-12-20: Galaxy A phone and Tab A tablet model catalogue added. This catalogue identifies hardware variants and does not confirm One UI 9 rollout or TUR CSC support.",
+      "Tab A11 and Tab A9 cellular variants are LTE, not 5G. Tab A11+ and Tab A9+ include 5G variants."
     ],
     "conclusion": "No exact model code + active TUR CSC + dated official stable-release record was verified in this pass. Keep devices[] empty; this does not mean unsupported.",
     "review_status": "official_sources_reviewed_no_exact_TUR_release_record",
     "latest_version_context": "Samsung Newsroom Türkiye has also published a One UI 9.5 beta notice dated 2026-11-19; this is not evidence of One UI 9 stable availability for a particular TUR device."
+  },
+  "model_catalog": {
+    "scope": "Samsung Galaxy A serisi telefon ve Tab A tabletlerinin model kataloğu. Model kodları ürün/varyant tanımlamasıdır; One UI 9 desteği veya TUR dağıtım kanıtı değildir.",
+    "checked_at": "2026-12-20",
+    "tablets": [
+      {
+        "device_name": "Galaxy Tab A11",
+        "variants": [
+          {
+            "connectivity": "Wi-Fi",
+            "model_code": "SM-X130"
+          },
+          {
+            "connectivity": "LTE",
+            "model_code": "SM-X135F"
+          }
+        ],
+        "model_code_status": "official_samsung_comparison"
+      },
+      {
+        "device_name": "Galaxy Tab A11+",
+        "variants": [
+          {
+            "connectivity": "Wi-Fi",
+            "model_code": "SM-X230"
+          },
+          {
+            "connectivity": "5G",
+            "model_code": "SM-X236B"
+          }
+        ],
+        "model_code_status": "official_samsung_turkey_catalog"
+      },
+      {
+        "device_name": "Galaxy Tab A9+",
+        "variants": [
+          {
+            "connectivity": "Wi-Fi",
+            "model_code": "SM-X210"
+          },
+          {
+            "connectivity": "5G",
+            "model_code": "SM-X216B"
+          }
+        ],
+        "model_code_status": "official_samsung_comparison"
+      },
+      {
+        "device_name": "Galaxy Tab A9",
+        "variants": [
+          {
+            "connectivity": "Wi-Fi",
+            "model_code": "SM-X110"
+          },
+          {
+            "connectivity": "LTE",
+            "model_code": "SM-X115F"
+          }
+        ],
+        "model_code_status": "official_samsung_comparison"
+      }
+    ],
+    "phones": [
+      {
+        "device_name": "Galaxy A57 5G",
+        "model_code": "SM-A576B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A56 5G",
+        "model_code": "SM-A566B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A55 5G",
+        "model_code": "SM-A556B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A54 5G",
+        "model_code": "SM-A546B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A53 5G",
+        "model_code": "SM-A536B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A52s 5G",
+        "model_code": "SM-A528B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A52 5G",
+        "model_code": "SM-A526B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A52 4G",
+        "model_code": "SM-A525F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A51 5G",
+        "model_code": "SM-A516B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A51",
+        "model_code": "SM-A515F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A50",
+        "model_code": "SM-A505F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A42 5G",
+        "model_code": "SM-A426B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A41",
+        "model_code": "SM-A415F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A40",
+        "model_code": "SM-A405F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A37 5G",
+        "model_code": "SM-A376B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A36 5G",
+        "model_code": "SM-A366B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A35 5G",
+        "model_code": "SM-A356B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A34 5G",
+        "model_code": "SM-A346B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A33 5G",
+        "model_code": "SM-A336B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A32 5G",
+        "model_code": "SM-A326B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A32 4G",
+        "model_code": "SM-A325F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A31",
+        "model_code": "SM-A315G",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A30s",
+        "model_code": "SM-A307F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A27 5G",
+        "model_code": "SM-A276B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A26 5G",
+        "model_code": "SM-A266B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A25 5G",
+        "model_code": "SM-A256B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A23 5G",
+        "model_code": "SM-A236B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A22 5G",
+        "model_code": "SM-A226B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A22 4G",
+        "model_code": "SM-A225F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A21s",
+        "model_code": "SM-A217F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A20s",
+        "model_code": "SM-A207F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A20e",
+        "model_code": "SM-A202F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A17 5G",
+        "model_code": "SM-A176B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A17 4G",
+        "model_code": "SM-A175F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A16 5G",
+        "model_code": "SM-A166B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A16 4G",
+        "model_code": "SM-A165F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A15 5G",
+        "model_code": "SM-A156B",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "verified"
+      },
+      {
+        "device_name": "Galaxy A15 4G",
+        "model_code": "SM-A155F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A07",
+        "model_code": "SM-A075F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      },
+      {
+        "device_name": "Galaxy A06",
+        "model_code": "SM-A065F",
+        "connectivity": "Cellular model (Wi-Fi is also supported)",
+        "model_code_status": "supplemental_catalog"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Samsung — Galaxy Tab A11/A9 family comparison",
+        "url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-tab-a11-vs-tab-a9-plus-vs-tab-a9/",
+        "source_type": "samsung_official",
+        "scope": "Tablet model and network variants"
+      },
+      {
+        "name": "Samsung Türkiye — Tab A11+ SKU list",
+        "url": "https://images.samsung.com/is/content/samsung/assets/tr/terms-and-conditions/9483_S-Wallet-15-Tablet-June.pdf",
+        "source_type": "samsung_official",
+        "scope": "Turkey SKU list confirms SM-X230 and SM-X236B variants"
+      },
+      {
+        "name": "Samsung Global — Smartphone model product list",
+        "url": "https://www.samsung.com/global/sustainability/policy-file/AYVhR1k6BicAIx95/LCA%20Results%20for%20Smartphones.pdf",
+        "source_type": "samsung_official",
+        "scope": "Some A-series product/model associations"
+      },
+      {
+        "name": "Samsung Parts — Galaxy A Series catalog",
+        "url": "https://www.samsung-parts.net/Smartphone/Galaxy-A-Series/en",
+        "source_type": "supplemental_catalog",
+        "scope": "Older A model discovery only; not One UI 9 proof"
+      }
+    ]
   }
 }
