@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "title": "Samsung Galaxy A serisi model kataloğu",
+  "generated_at": "2026-12-20",
+  "purpose": "Galaxy A telefon ve Tab A tablet modellerinin Wi-Fi/LTE/5G varyantlarını ve model kodlarını kataloglamak. Bu katalog One UI 9 uyumluluk listesi değildir.",
+  "scope_note": "Telefonlarda Wi-Fi/5G ayrı model çeşidi değildir; tabloda temel model kodu listelenir. Tabletler için Wi-Fi, LTE ve 5G varyantları ayrı kayıttır. Bölgesel model kodları ve Türkiye CSC ayrıca doğrulanmalıdır.",
+  "verification_policy": "Model kimliği doğrulaması One UI sürüm uyumluluğunu veya Türkiye/TUR dağıtımını kanıtlamaz. one_ui_9_compatibility değeri resmi, model ve bölgeye özgü kararlı güncelleme kanıtı olmadan 'verified' olarak değiştirilmemelidir.",
+  "records": [
+    {
+      "device_name": "Galaxy A57 5G",
+      "model_code": "SM-A576B",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/support/model/SM-A576BZABTUR/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy A37 5G",
+      "model_code": "SM-A376B",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/support/model/SM-A376BLVDTUR/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy A56 5G",
+      "model_code": "SM-A566B",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566bzkatur/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy Tab A11 Wi-Fi",
+      "model_code": "SM-X130",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/tablets/galaxy-tab-a/galaxy-tab-a11-silver-64gb-sm-x130nzsatur/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy Tab A11 5G",
+      "model_code": "SM-X135F",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135fzaatur/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy Tab A11+ Wi-Fi",
+      "model_code": "SM-X230",
+      "evidence_type": "model_identity_only",
+      "market_scope": "Samsung Türkiye product/support evidence",
+      "source_url": "https://www.samsung.com/tr/support/model.SM-X230NZSPTUR/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    },
+    {
+      "device_name": "Galaxy Tab A11+ 5G",
+      "model_code": "SM-X236B",
+      "evidence_type": "model_identity_only",
+      "market_scope": "EU model variant; Türkiye CSC not verified",
+      "source_url": "https://www.samsung.com/ie/support/model/SM-X236BZAREUB/",
+      "checked_at": "2026-12-20",
+      "one_ui_9_compatibility": "not_verified",
+      "csc": "not_verified"
+    }
+  ]
+}
