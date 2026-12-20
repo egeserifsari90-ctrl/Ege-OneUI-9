@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T10:14:58.109313+00:00",
+  "generated_at": "2026-12-20T11:12:45.435282+00:00",
   "source": "Structured country cihazlar.json files",
   "device_count": 64,
   "note": "Only explicit device entries are merged. Empty country device files do not imply compatibility.",
