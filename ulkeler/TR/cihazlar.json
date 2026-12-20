@@ -3,8 +3,8 @@
   "country": "Türkiye",
   "country_code": "TR",
   "csc": "TUR",
-  "generated_at": "2026-12-17",
-  "note": "Türkiye/TUR için model bazlı kararlı One UI 9 dağıtımı bu incelemede resmî kaynaklarla doğrulanamadı. devices[] boş olması desteklenmediği anlamına gelmez. Hong Kong/TGY veya başka CSC kayıtlarından TUR sonucu çıkarılamaz.",
+  "generated_at": "2026-12-20",
+  "note": "Bu dosya Türkiye/TUR için doğrulanmış One UI 9 kararlı dağıtım kayıtlarını içerir. Model kataloğu (Wi-Fi/LTE/5G varyantları) ayrı kayıttır; modelin bulunması One UI 9 uyumluluğu anlamına gelmez. Yalnızca Samsung'un tam model kodu + TUR CSC + tarihli kararlı dağıtım kanıtı olan cihazlar devices[] içine eklenir.",
   "devices": [],
   "required_fields_for_new_record": [
     "device_name",
@@ -23,7 +23,7 @@
     "completed",
     "not_supported"
   ],
-  "research_checked_at": "2026-12-17",
+  "research_checked_at": "2026-12-20",
   "research_summary": {
     "sources_reviewed": [
       {
@@ -41,16 +41,39 @@
       {
         "name": "Samsung Türkiye — Güncelmiyiz kullanım açıklaması",
         "url": "https://www.samsung.com/tr/support/mobile-devices/guncelmiyizcom-nedir-ve-nasil-kullanilir/"
+      },
+      {
+        "name": "Samsung Türkiye — Galaxy Tab A11 Wi-Fi",
+        "url": "https://www.samsung.com/tr/support/model.SM-X130NZSBTUR/"
+      },
+      {
+        "name": "Samsung Türkiye — Galaxy Tab A11 5G",
+        "url": "https://www.samsung.com/tr/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135fzaatur/"
+      },
+      {
+        "name": "Samsung Türkiye — Galaxy Tab A11+ Wi-Fi",
+        "url": "https://www.samsung.com/tr/support/model.SM-X230NZSPTUR/"
+      },
+      {
+        "name": "Samsung Türkiye — Galaxy A56 5G",
+        "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566bzkatur/"
+      },
+      {
+        "name": "Samsung Newsroom Türkiye — Galaxy A57 5G ve A37 5G tanıtımı",
+        "url": "https://news.samsung.com/tr/samsung-ust-duzey-ozellikleri-uygun-fiyatla-sunan-galaxy-a57-5g-ve-galaxy-a37-5g-modellerini-tanitti"
       }
     ],
     "findings": [
       "Samsung Türkiye's One UI 9 product page names Galaxy Z Fold8 Ultra, Galaxy Z Fold8 and Galaxy Z Flip8 as the first devices, but does not give Turkey-specific model codes or stable-release dates.",
       "Samsung Newsroom Türkiye's 20 May 2026 announcement concerns the Galaxy S26 beta; it is not proof of stable rollout to TUR CSC devices.",
       "The general Samsung Turkey update guide explains how to check updates but does not list One UI 9 releases by model.",
-      "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi."
+      "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi.",
+      "20 Aralık 2026 kontrolünde Galaxy Tab A11 Wi-Fi için SM-X130 ve Galaxy Tab A11 5G için SM-X135F Samsung Türkiye model sayfaları üzerinden kontrol edildi; A11+ Wi-Fi SM-X230 Samsung Türkiye destek kaydıyla doğrulandı.",
+      "Galaxy A56 5G için SM-A566B Samsung Türkiye ürün sayfasında doğrulandı. Galaxy A57 5G ve A37 5G Samsung Newsroom Türkiye'de ürün ailesi olarak duyurulmuş olmakla birlikte, bu kaynak tek başına bölgesel model kodu veya TUR kararlı One UI 9 dağıtımını doğrulamaz.",
+      "A serisi telefon ve tabletlerinin model kodu listesi, One UI 9 uyumluluk listesiyle karıştırılmamalıdır. Türkiye/TUR için doğrulanmış kararlı dağıtım kanıtı olmayan cihazlar devices[] içine eklenmedi."
     ],
-    "conclusion": "No exact model code + active TUR CSC + dated official stable-release record was verified in this pass. Keep devices[] empty; this does not mean unsupported.",
-    "review_status": "official_sources_reviewed_no_exact_TUR_release_record",
+    "conclusion": "Bu dosyada yalnızca Türkiye/TUR için tarihli, model kodu belirli Samsung resmî kararlı One UI 9 dağıtım kayıtları tutulur. Cihaz kataloğu ayrı bir dosyada model varyantlarını tutmalıdır.",
+    "review_status": "catalog_scope_clarified_model_inventory_not_compatibility",
     "latest_version_context": "Samsung Newsroom Türkiye has also published a One UI 9.5 beta notice dated 2026-11-19; this is not evidence of One UI 9 stable availability for a particular TUR device."
   }
 }
