@@ -45,10 +45,34 @@
       "source_type": "samsung_official",
       "use": "19 Kasım 2026 tarihli One UI 9.5 beta programı duyurusu; One UI 9 için model/CSC bazlı kararlı dağıtım kaydı değildir.",
       "evidence_class": "later_beta_announcement"
+    },
+    {
+      "name": "Samsung — Galaxy Tab A11/A9 family comparison",
+      "url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-tab-a11-vs-tab-a9-plus-vs-tab-a9/",
+      "source_type": "samsung_official",
+      "use": "Tablet model/connectivity variants; A11/A9 cellular variants are LTE, A9+ supports 5G."
+    },
+    {
+      "name": "Samsung Türkiye — Galaxy Tab A11+ SKU list",
+      "url": "https://images.samsung.com/is/content/samsung/assets/tr/terms-and-conditions/9483_S-Wallet-15-Tablet-June.pdf",
+      "source_type": "samsung_official",
+      "use": "Turkey SKU catalogue identifies SM-X230 Wi-Fi and SM-X236B 5G variants."
+    },
+    {
+      "name": "Samsung Global — Smartphone model product list",
+      "url": "https://www.samsung.com/global/sustainability/policy-file/AYVhR1k6BicAIx95/LCA%20Results%20for%20Smartphones.pdf",
+      "source_type": "samsung_official",
+      "use": "Product/model association evidence for a subset of Galaxy A models."
+    },
+    {
+      "name": "Samsung Parts — Galaxy A Series catalog",
+      "url": "https://www.samsung-parts.net/Smartphone/Galaxy-A-Series/en",
+      "source_type": "supplemental_catalog",
+      "use": "Supplemental discovery for older Galaxy A model codes; not One UI 9 compatibility evidence."
     }
   ],
   "verification_requirement": "Do not infer a TUR software release from a product-family marketing page, beta program or another country's CSC. Add a device record only after full model code, active CSC TUR and a dated official Samsung stable-update record are all evidenced.",
-  "research_checked_at": "2026-12-17",
+  "research_checked_at": "2026-12-20",
   "research_findings": [
     {
       "topic": "One UI 9 Turkey general availability",
@@ -69,6 +93,11 @@
       "topic": "Samsung Türkiye One UI 9 product page rechecked 2026-12-17",
       "finding": "Page describes One UI 9 and initial device families; the retrieved content does not list a specific full model code, active TUR CSC, and dated stable rollout for any device.",
       "classification": "official_general_page_not_model_csc_stable_release"
+    },
+    {
+      "topic": "Galaxy A model catalogue",
+      "finding": "Galaxy A phone and Tab A tablet model/connectivity variants catalogued. Model catalogue is not a One UI 9 rollout confirmation.",
+      "classification": "model_catalog_only"
     }
   ],
   "research_review": {
