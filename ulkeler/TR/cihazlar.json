@@ -70,10 +70,706 @@
       "17 Aralık 2026 kontrolünde Samsung Türkiye One UI 9 sayfası genel ürün bilgisi veriyor; tam model kodu + TUR CSC + tarihli kararlı dağıtım kaydı sunmuyor. Bu nedenle cihaz kaydı eklenmedi.",
       "20 Aralık 2026 kontrolünde Galaxy Tab A11 Wi-Fi için SM-X130 ve Galaxy Tab A11 5G için SM-X135F Samsung Türkiye model sayfaları üzerinden kontrol edildi; A11+ Wi-Fi SM-X230 Samsung Türkiye destek kaydıyla doğrulandı.",
       "Galaxy A56 5G için SM-A566B Samsung Türkiye ürün sayfasında doğrulandı. Galaxy A57 5G ve A37 5G Samsung Newsroom Türkiye'de ürün ailesi olarak duyurulmuş olmakla birlikte, bu kaynak tek başına bölgesel model kodu veya TUR kararlı One UI 9 dağıtımını doğrulamaz.",
-      "A serisi telefon ve tabletlerinin model kodu listesi, One UI 9 uyumluluk listesiyle karıştırılmamalıdır. Türkiye/TUR için doğrulanmış kararlı dağıtım kanıtı olmayan cihazlar devices[] içine eklenmedi."
+      "A serisi telefon ve tabletlerinin model kodu listesi, One UI 9 uyumluluk listesiyle karıştırılmamalıdır. Türkiye/TUR için doğrulanmış kararlı dağıtım kanıtı olmayan cihazlar devices[] içine eklenmedi.",
+      "Model kataloğu S23–S26 Galaxy S telefonlarını, Tab S9–S12 tabletlerini ve Wi-Fi/5G varyantlarını kapsayacak şekilde genişletildi. Model ailesi kodları, Türkiye satış SKU'su veya aktif TUR CSC kanıtı olarak yorumlanmamalıdır.",
+      "Samsung'un model bazlı One UI 9 güncelleme bültenleri Galaxy S26, S26+ ve XCover7 için bulundu. Türkçe sayfa dili aktif TUR CSC kanıtı değildir; bu nedenle devices[] içine TUR kararlı dağıtım kaydı eklenmedi.",
+      "Galaxy S26 FE ve Galaxy Tab S12 serisinin Android 17/One UI 9 ile piyasaya sunulduğuna dair Samsung ürün karşılaştırma bilgisi katalog kanıtına eklendi; bu, OTA dağıtımı veya TUR CSC uygunluğu değildir."
     ],
-    "conclusion": "Bu dosyada yalnızca Türkiye/TUR için tarihli, model kodu belirli Samsung resmî kararlı One UI 9 dağıtım kayıtları tutulur. Cihaz kataloğu ayrı bir dosyada model varyantlarını tutmalıdır.",
-    "review_status": "catalog_scope_clarified_model_inventory_not_compatibility",
-    "latest_version_context": "Samsung Newsroom Türkiye has also published a One UI 9.5 beta notice dated 2026-11-19; this is not evidence of One UI 9 stable availability for a particular TUR device."
+    "conclusion": "Model kataloğu A/S telefon serilerini ve Tab A/S varyantlarını kapsar. One UI 9 model-bazlı resmî bültenleri ayrı kanıt olarak kaydedilir. Aktif TUR CSC doğrulanmadığından devices[] boş tutulur; bu durum desteklenmiyor anlamına gelmez.",
+    "review_status": "model_catalog_expanded_and_global_model_specific_one_ui_9_bulletins_recorded_tur_csc_unverified",
+    "latest_version_context": "Samsung Newsroom Türkiye has also published a One UI 9.5 beta notice dated 2026-11-19; this is not evidence of One UI 9 stable availability for a particular TUR device.",
+    "model_catalog": {
+      "checked_at": "2026-12-20",
+      "scope": "Galaxy A serisi telefon ve Tab A serisi tablet model kodlarının kataloglanması; bu kayıt One UI 9 dağıtım uygunluğu iddiası değildir.",
+      "entries": [
+        {
+          "device_name": "Galaxy Tab A11",
+          "model_code": "SM-X130",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A11",
+          "model_code": "SM-X135F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A11+",
+          "model_code": "SM-X230",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A11+",
+          "model_code": "SM-X236B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A9+",
+          "model_code": "SM-X210",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A9+",
+          "model_code": "SM-X216B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A9",
+          "model_code": "SM-X110",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy Tab A9",
+          "model_code": "SM-X115F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A57 5G",
+          "model_code": "SM-A576B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A56 5G",
+          "model_code": "SM-A566B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A55 5G",
+          "model_code": "SM-A556B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A54 5G",
+          "model_code": "SM-A546B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A53 5G",
+          "model_code": "SM-A536B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A52s 5G",
+          "model_code": "SM-A528B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A52 5G",
+          "model_code": "SM-A526B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A52",
+          "model_code": "SM-A525F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A51 5G",
+          "model_code": "SM-A516B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A51",
+          "model_code": "SM-A515F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A37 5G",
+          "model_code": "SM-A376B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A36 5G",
+          "model_code": "SM-A366B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A35 5G",
+          "model_code": "SM-A356B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A34 5G",
+          "model_code": "SM-A346B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A33 5G",
+          "model_code": "SM-A336B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A32 5G",
+          "model_code": "SM-A326B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A32",
+          "model_code": "SM-A325F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A27 5G",
+          "model_code": "SM-A276B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A26 5G",
+          "model_code": "SM-A266B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A25 5G",
+          "model_code": "SM-A256B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A24",
+          "model_code": "SM-A245F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A23 5G",
+          "model_code": "SM-A236B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A22 5G",
+          "model_code": "SM-A226B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A22",
+          "model_code": "SM-A225F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A21s",
+          "model_code": "SM-A217F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A17 5G",
+          "model_code": "SM-A176B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A17",
+          "model_code": "SM-A175F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A16 5G",
+          "model_code": "SM-A166B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A16",
+          "model_code": "SM-A165F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A15 5G",
+          "model_code": "SM-A156B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A15",
+          "model_code": "SM-A155F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A14 5G",
+          "model_code": "SM-A146B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A14",
+          "model_code": "SM-A145F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A07",
+          "model_code": "SM-A075F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A06",
+          "model_code": "SM-A065F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A05s",
+          "model_code": "SM-A057F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A05",
+          "model_code": "SM-A055F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A04s",
+          "model_code": "SM-A047F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A04",
+          "model_code": "SM-A045F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A03s",
+          "model_code": "SM-A037F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A03",
+          "model_code": "SM-A035F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy A02s",
+          "model_code": "SM-A025F",
+          "connectivity": "LTE",
+          "market": "global model family; Türkiye satış SKU/CSC separately verified where available"
+        },
+        {
+          "device_name": "Galaxy S26 Ultra",
+          "model_code": "SM-S948B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S26+",
+          "model_code": "SM-S947B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S26",
+          "model_code": "SM-S942B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S26 FE",
+          "model_code": "SM-S741B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S25 Ultra",
+          "model_code": "SM-S938B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S25+",
+          "model_code": "SM-S936B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S25 Edge",
+          "model_code": "SM-S937B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S25 FE",
+          "model_code": "SM-S731B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S25",
+          "model_code": "SM-S931B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S24 Ultra",
+          "model_code": "SM-S928B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S24+",
+          "model_code": "SM-S926B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S24 FE",
+          "model_code": "SM-S721B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S24",
+          "model_code": "SM-S921B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S23 Ultra",
+          "model_code": "SM-S918B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S23+",
+          "model_code": "SM-S916B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S23 FE",
+          "model_code": "SM-S711B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy S23",
+          "model_code": "SM-S911B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S12 Ultra",
+          "model_code": "SM-X940",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S12 Ultra",
+          "model_code": "SM-X946",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S12+",
+          "model_code": "SM-X840",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S12+",
+          "model_code": "SM-X846",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S11 Ultra",
+          "model_code": "SM-X930",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S11 Ultra",
+          "model_code": "SM-X936B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S11",
+          "model_code": "SM-X730",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S11",
+          "model_code": "SM-X736B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 Ultra",
+          "model_code": "SM-X920",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 Ultra",
+          "model_code": "SM-X926B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10+",
+          "model_code": "SM-X820",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10+",
+          "model_code": "SM-X826B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 FE+",
+          "model_code": "SM-X620",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 FE+",
+          "model_code": "SM-X626B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 FE",
+          "model_code": "SM-X520",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 FE",
+          "model_code": "SM-X526B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 Lite",
+          "model_code": "SM-X400",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S10 Lite",
+          "model_code": "SM-X406B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 Ultra",
+          "model_code": "SM-X910",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 Ultra",
+          "model_code": "SM-X916B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9+",
+          "model_code": "SM-X810",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9+",
+          "model_code": "SM-X816B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 FE+",
+          "model_code": "SM-X610",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 FE+",
+          "model_code": "SM-X616B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 FE",
+          "model_code": "SM-X510",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9 FE",
+          "model_code": "SM-X516B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9",
+          "model_code": "SM-X710",
+          "connectivity": "Wi-Fi",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        },
+        {
+          "device_name": "Galaxy Tab S9",
+          "model_code": "SM-X716B",
+          "connectivity": "5G",
+          "market": "global model family; Türkiye sales SKU/CSC not asserted"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Samsung Türkiye — Galaxy Tab A11 ürün destek ve SKU kayıtları",
+          "url": "https://www.samsung.com/tr/support/model/SM-X230NZAPTUR/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung Türkiye — Tab A11/A11+ ürün SKU listesi",
+          "url": "https://images.samsung.com/is/content/samsung/assets/tr/terms-and-conditions/9667_TAB-BMSM-Legal-JuneUpdate.pdf",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung Galaxy A ürün aileleri",
+          "url": "https://www.samsung.com/fr/guide-achat-mobile/choisir-son-smartphone/meilleurs-smartphones-galaxy-a/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Model-code cross-check reference",
+          "url": "https://www.samsung-parts.net/epages/Samsung-Parts.sf/en_GB/?ObjectPath=%2FShops%2FSamsung-Parts%2FCategories%2FSmartphone%2FGalaxy_A_Series",
+          "source_type": "third_party_reference"
+        },
+        {
+          "name": "Samsung Türkiye — Galaxy S26 FE product page",
+          "url": "https://www.samsung.com/tr/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggtur/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung — Galaxy S26 series official model-code comparison",
+          "url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-s26-ultra-vs-galaxy-s26plus-vs-galaxy-s26/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung — Galaxy Tab S12 Ultra and S12+ official comparison",
+          "url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-tab-s12-ultra-vs-galaxy-tab-s12plus/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung Support — Galaxy Tab S11 and S11 Ultra Wi-Fi/5G model codes",
+          "url": "https://www.samsung.com/de/support/model/SM-X730NZAREUB/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung Support — Galaxy Tab S11 Ultra 5G model code",
+          "url": "https://www.samsung.com/de/support/model/SM-X936BZAREUB/",
+          "source_type": "samsung_official"
+        },
+        {
+          "name": "Samsung global sustainability model inventory — Galaxy S/A/Tab code cross-check",
+          "url": "https://www.samsung.com/global/sustainability/policy-file/AYVhR1k6BicAIx95/LCA_Results_for_Smartphones.pdf",
+          "source_type": "samsung_official"
+        }
+      ],
+      "note": "Only SM-X130/SM-X135F, SM-X230/SM-X236B and selected current Galaxy A phone codes were cross-checked in this research pass. Older/other model codes are reference-catalog entries and require SKU-level Samsung Turkey confirmation before being treated as official TUR-market variants. A24/A07/A06 are LTE-only entries in this model catalog; do not label them 5G. S serisi telefonlar (S23–S26) ve Tab S9–S12 Wi-Fi/5G varyantları da eklendi. Kodlar model ailesi referansıdır; bölgesel satış SKU'su veya TUR CSC oldukları ayrıca kanıtlanmadıkça varsayılmaz.",
+      "one_ui_9_release_evidence": [
+        {
+          "device_name": "Galaxy S26 Ultra",
+          "model_code": "SM-S948B",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "build_number": "S948BXXU4BZI6",
+          "source_date": "2026-09-29",
+          "official_source_url": "https://doc.samsungmobile.com/SM-S948B/037187260310/tur.html",
+          "evidence_scope": "Samsung model-specific update bulletin; Turkish-language page, not proof of active TUR CSC",
+          "active_tur_csc_verified": false
+        },
+        {
+          "device_name": "Galaxy S26+",
+          "model_code": "SM-S947B",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "build_number": "S947BXXU4BZI6",
+          "source_date": "2026-09-29",
+          "official_source_url": "https://doc.samsungmobile.com/SM-S947B/037143260310/eng.html",
+          "evidence_scope": "Samsung model-specific update bulletin; English-language page, not proof of active TUR CSC",
+          "active_tur_csc_verified": false
+        },
+        {
+          "device_name": "Galaxy S26",
+          "model_code": "SM-S942B",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "build_number": "S942BXXU4BZI6",
+          "source_date": "2026-09-30",
+          "official_source_url": "https://doc.samsungmobile.com/SM-S942B/037157260310/eng.html",
+          "evidence_scope": "Samsung model-specific update bulletin; English-language page, not proof of active TUR CSC",
+          "active_tur_csc_verified": false
+        },
+        {
+          "device_name": "Galaxy XCover7",
+          "model_code": "SM-G556B",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "build_number": "G556BXXUJFZJC",
+          "source_date": "2026-11-12",
+          "official_source_url": "https://doc.samsungmobile.com/SM-G556B/033923250603/tur.html",
+          "evidence_scope": "Samsung model-specific Turkish-language update bulletin; active TUR CSC not independently established",
+          "active_tur_csc_verified": false
+        }
+      ],
+      "factory_one_ui_9_models": [
+        {
+          "device_name": "Galaxy S26 FE",
+          "model_code": "SM-S741B",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "official_source_url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-s26-fe-vs-galaxy-s26/",
+          "evidence_scope": "Factory software version, not evidence of OTA eligibility or active TUR CSC"
+        },
+        {
+          "device_name": "Galaxy Tab S12 Ultra / S12+",
+          "model_code": "SM-X940 / SM-X840 (Wi-Fi); SM-X946 / SM-X846 (5G)",
+          "one_ui_version": "One UI 9",
+          "android_version": "Android 17",
+          "official_source_url": "https://www.samsung.com/de/support/mobile-devices/vergleich-galaxy-tab-s12-ultra-vs-galaxy-tab-s12plus/",
+          "evidence_scope": "Factory software version, not evidence of OTA eligibility or active TUR CSC"
+        }
+      ]
+    }
   }
 }
